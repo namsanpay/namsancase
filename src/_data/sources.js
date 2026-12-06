@@ -1,10 +1,36 @@
-// 근거 링크 — ChatGPT 1차 원고(2026-12-06) 'E. 근거 및 검토 기록' 그대로. 게시 전 노무사 원문 대조 필요.
+// 근거 링크 — v2.1(2026-12-06, Claude 보완). 공개 페이지에는 원문 확인이 가능한 공식 자료 위주로 연결합니다.
+// pub: 링크 옆에 표시할 출처 기관. 게시 전 담당 노무사가 원문·시행본·확정 여부를 대조합니다.
 export default {
-  L1: { label: "근로기준법 제76조의3", url: "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1028252295" },
-  L2: { label: "남녀고용평등과 일·가정 양립 지원에 관한 법률 제14조", url: "https://www.law.go.kr/lsInfoP.do?ancYnChk=0&lsId=000130" },
-  L3: { label: "근로기준법", url: "https://www.law.go.kr/LSW/lsInfoP.do?ancYnChk=0&chrClsCd=010202&efYd=20261008&lsiSeq=285279" },
-  L4: { label: "근로기준법 제24조", url: "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1025589767" },
-  L5: { label: "근로기준법 제28조", url: "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1029729049" },
-  P1: { label: "대법원 2021. 2. 25. 선고 2018다253680 판결", url: "https://www.law.go.kr/LSW/precInfoP.do?precSeq=214209" },
-  P2: { label: "근로자성 판단 법리 관련 판례", url: "https://www.law.go.kr/precInfoP.do?precSeq=216309" },
+  LSA: { label: "근로기준법", pub: "국가법령정보센터", url: "https://www.law.go.kr/법령/근로기준법" },
+  LSA76: { label: "근로기준법 제76조의2·제76조의3", pub: "국가법령정보센터", url: "https://www.law.go.kr/법령/근로기준법/제76조의3" },
+  TULRAA: { label: "노동조합 및 노동관계조정법", pub: "국가법령정보센터", url: "https://www.law.go.kr/법령/노동조합및노동관계조정법" },
+  LCA: { label: "노동위원회법", pub: "국가법령정보센터", url: "https://www.law.go.kr/법령/노동위원회법" },
+  PIPA: { label: "개인정보 보호법", pub: "국가법령정보센터", url: "https://www.law.go.kr/법령/개인정보보호법" },
+
+  MOEL_MANUAL: { label: "직장 내 괴롭힘 예방·대응 매뉴얼(2026. 7.)", pub: "고용노동부", url: "https://www.moel.go.kr/policy/policydata/view.do?bbs_seq=20260701008" },
+  MOEL_PR: { label: "직장 내 괴롭힘 '셀프조사' 막고 판단 기준은 더 명확하게(2026. 7. 2. 보도자료)", pub: "고용노동부", url: "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=19610" },
+  NLRC: { label: "중앙노동위원회", pub: "중앙노동위원회", url: "https://www.nlrc.go.kr/" },
+  BILL_PRESUME: { label: "근로기준법 일부개정법률안(근로자 추정, 의안번호 2215572)", pub: "법제처 국민참여입법센터", url: "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2215572/detailRP" },
+
+  P_2004DA29736: { label: "대법원 2006. 12. 7. 선고 2004다29736 판결", pub: "국가법령정보센터", url: "https://www.law.go.kr/LSW/precInfoP.do?precSeq=194093" },
+  P_2011DA78804: { label: "대법원 2014. 2. 13. 선고 2011다78804 판결", pub: "국가법령정보센터", url: "https://www.law.go.kr/LSW//precInfoP.do?precSeq=205595" },
+  P_2014DU12598: { label: "대법원 2018. 6. 15. 선고 2014두12598, 2014두12604 판결", pub: "대법원", url: "https://www.scourt.go.kr/sjudge/1529395804591_171004.pdf" },
+  P_2015DU38092: { label: "대법원 2018. 10. 12. 선고 2015두38092 판결", pub: "대법원", url: "https://www.scourt.go.kr/sjudge/1539666906320_141506.pdf" },
+  P_2024DU32973: { label: "대법원 2024. 7. 25. 선고 2024두32973 판결", pub: "국가법령정보센터", url: "https://www.law.go.kr/LSW//precInfoP.do?precSeq=241221" },
+  P_2024DA250873: { label: "대법원 2024. 9. 12. 선고 2024다250873 판결", pub: "대법원", url: "https://scourt.go.kr/supreme/news/NewsViewAction2.work?gubun=4&seqnum=10049" },
+  P_2024DU40493: { label: "대법원 2024. 9. 13. 선고 2024두40493 판결", pub: "대법원", url: "https://scourt.go.kr/sjudge/1727095596283_214636.pdf" },
+  P_2024DU61155: { label: "대법원 2026. 8. 13. 선고 2024두61155 판결", pub: "국가법령정보센터", url: "https://www.law.go.kr/LSW/precInfoP.do?precSeq=624895" },
+  P_94DA52928: { label: "대법원 1995. 10. 13. 선고 94다52928 판결", pub: "국가법령정보센터", url: "https://www.law.go.kr/LSW/precInfoP.do?evtNo=94%EB%8B%A452928" },
+  P_95DA45934: { label: "대법원 1996. 12. 6. 선고 95다45934 판결", pub: "찾기쉬운 생활법령정보", url: "https://www.easylaw.go.kr/CSA/template/hwp/csm/514/3-1-3-3/parsed/content.view.html" },
+  P_2020DA301155: { label: "대법원 2022. 2. 10. 선고 2020다301155 판결", pub: "국가법령정보센터", url: "https://www.law.go.kr/LSW/precInfoP.do?evtNo=2020%EB%8B%A4301155" },
+  P_2024DU37015: { label: "대법원 2026. 7. 9. 선고 2024두37015 판결", pub: "법률신문 보도", url: "https://www.lawtimes.co.kr/news/articleViewAmp.html?idxno=223309" },
+
+  // 기존 실무 Q&A(1차 원고)에서 쓰던 키 — 글 본문은 이번 개편 대상이 아니므로 유지
+  L1: { label: "근로기준법 제76조의3", pub: "국가법령정보센터", url: "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1028252295" },
+  L3: { label: "근로기준법", pub: "국가법령정보센터", url: "https://www.law.go.kr/LSW/lsInfoP.do?ancYnChk=0&chrClsCd=010202&efYd=20261008&lsiSeq=285279" },
+  L5: { label: "근로기준법 제28조", pub: "국가법령정보센터", url: "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1029729049" },
+  P2: { label: "근로자성 판단 법리 관련 판례", pub: "국가법령정보센터", url: "https://www.law.go.kr/precInfoP.do?precSeq=216309" },
+
+  NAMSAN_RECORD: { label: "노무법인 남산 주요실적", pub: "노무법인 남산", url: "https://www.namsanhr.com/page/record.php" },
+  NAMSAN_CASE: { label: "노무법인 남산 노동사건 대리", pub: "노무법인 남산", url: "https://www.namsanhr.com/page/business02.php" },
 };

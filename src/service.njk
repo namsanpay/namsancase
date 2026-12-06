@@ -12,26 +12,38 @@ eleventyComputed:
 <div class="sub-hero"><nav class="crumbs wrap" aria-label="위치"><a href="/">홈</a> › <a href="/#services">주요 업무</a> › <span>{{ s.title }}</span></nav>
 <section class="wrap page-head">
   <p class="eyebrow">{{ site.center }}</p>
-  <h1>{{ s.title }}</h1>
-  <p>{{ s.desc }}</p>
+  <h1>{{ s.h1 }}</h1>
+  <p>{{ s.sub }}</p>
 </section></div>
 
 <section class="wrap svc-body">
-  <div class="prose-block">
-    {% for p in s.paras %}<p>{{ p }}</p>{% endfor %}
+  <div class="lead-box">
+    <p class="refs-h">핵심 요약</p>
+    <p>{{ s.lead }}</p>
   </div>
 
-  {% if s.prepare %}
-  <div class="prep">
-    <p class="refs-h">상담 시 준비할 자료</p>
-    <p>{{ s.prepare }}</p>
+  {% for sec in s.sections %}
+  <div class="svc-sec">
+    <h2>{{ sec.h }}</h2>
+    {% for p in sec.p %}<p>{{ p }}</p>{% endfor %}
+    {% if sec.ul %}<ul>{% for li in sec.ul %}<li>{{ li }}</li>{% endfor %}</ul>{% endif %}
+    {% if sec.ol %}<ol>{% for li in sec.ol %}<li>{{ li }}</li>{% endfor %}</ol>{% endif %}
+    {% for p in sec.after %}<p>{{ p }}</p>{% endfor %}
+    {% if sec.dl %}<dl class="flow">{% for d in sec.dl %}<div><dt>{{ d.t }}</dt><dd>{{ d.d }}</dd></div>{% endfor %}</dl>{% endif %}
+  </div>
+  {% endfor %}
+
+  {% if s.faq and s.faq.length %}
+  <div class="svc-sec faq">
+    <h2>기업이 자주 묻는 질문</h2>
+    {% for f in s.faq %}<details{% if loop.first %} open{% endif %}><summary>{{ f.q }}</summary><p>{{ f.a }}</p></details>{% endfor %}
   </div>
   {% endif %}
 
-  {% if s.questions.length %}
-  <div class="svc-q">
-    <p class="refs-h">기업이 자주 묻는 질문</p>
-    <ul>{% for q in s.questions %}<li>{{ q }}</li>{% endfor %}</ul>
+  {% if s.prepare %}
+  <div class="prep">
+    <p class="refs-h">상담 시 알려 주실 자료</p>
+    <p>{{ s.prepare }}</p>
   </div>
   {% endif %}
 
@@ -46,8 +58,16 @@ eleventyComputed:
   </div>
   {% endif %}
 
-  {% set basis = s.basis %}{% set refs = s.refs %}
+  {% set refs = s.refs %}{% set basis = "" %}
   {% include "refs.njk" %}
+
+  {% if s.related and s.related.length %}
+  <div class="rel-svc">
+    <p class="refs-h">관련 업무</p>
+    <ul>{% for id in s.related %}{% set r = svc | byId(id) %}<li><a href="{{ r.url }}">{{ r.title }}</a></li>{% endfor %}</ul>
+  </div>
+  {% endif %}
+  <p class="note">이 페이지는 일반적인 업무 안내이며, 개별 사건에 대한 법률 판단은 사실관계와 규정을 검토한 뒤 드립니다.</p>
 </section>
 
 <section class="wrap section section-last">
@@ -55,7 +75,7 @@ eleventyComputed:
     <div>
       <p class="consult-role">{{ s.title }} 상담</p>
       <p class="consult-name">기업 사건 상담 및 의뢰</p>
-      <p>사건의 종류와 진행 단계에 따라 필요한 업무를 상담할 수 있습니다.</p>
+      <p>사건의 진행 단계와 필요한 업무에 따라 상담합니다.</p>
       <p>전화 <a href="tel:{{ site.phone.split('~')[0] }}">{{ site.phone }}</a> · 이메일 <a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
     </div>
     <a class="btn btn-light" href="/contact/">상담 신청</a>
@@ -67,6 +87,9 @@ eleventyComputed:
   "@context": "https://schema.org",
   "@graph": [
     { "@type": "Service", "name": {{ s.title | dump | safe }}, "description": {{ s.desc | dump | safe }}, "provider": { "@id": "{{ site.url }}/#org" }, "areaServed": "대한민국", "url": "{{ site.url }}{{ s.url }}" },
+    {% if s.faq and s.faq.length %}{ "@type": "FAQPage", "mainEntity": [{% for f in s.faq %}
+      { "@type": "Question", "name": {{ f.q | dump | safe }}, "acceptedAnswer": { "@type": "Answer", "text": {{ f.a | dump | safe }} } }{% if not loop.last %},{% endif %}{% endfor %}
+    ] },{% endif %}
     { "@type": "BreadcrumbList", "itemListElement": [
       { "@type": "ListItem", "position": 1, "name": "홈", "item": "{{ site.url }}/" },
       { "@type": "ListItem", "position": 2, "name": {{ s.title | dump | safe }}, "item": "{{ site.url }}{{ s.url }}" } ] }

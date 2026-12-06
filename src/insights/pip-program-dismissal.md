@@ -7,7 +7,8 @@ description: "PIP를 운영했다는 사실 자체가 해고의 정당성을 보
 basis: "대법원 2018다253680"
 refs: ["P1"]
 services: ["S05"]
-permalink: /insights/pip-program-dismissal/
+permalink: false  # 원래 주소: /insights/pip-program-dismissal/
+draft: true # 2026-12-06 v2 개편: 센터 제외 업무(대표 확인 후 삭제 여부 결정)
 ---
 
 <div class="callout"><strong>핵심 결론</strong><br>PIP를 운영했다는 사실 자체가 해고의 정당성을 보장하지 않습니다. 프로그램이 직무수행 개선에 실질적으로 도움이 되는지와 결과를 평가할 수 있는 자료가 중요합니다.</div>

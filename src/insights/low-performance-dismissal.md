@@ -7,7 +7,8 @@ description: "평가 하위등급이라는 사정만으로 해고가 당연히 �
 basis: "근로기준법 제23조, 대법원 2018다253680"
 refs: ["L3", "P1"]
 services: ["S05"]
-permalink: /insights/low-performance-dismissal/
+permalink: false  # 원래 주소: /insights/low-performance-dismissal/
+draft: true # 2026-12-06 v2 개편: 센터 제외 업무(대표 확인 후 삭제 여부 결정)
 ---
 
 <div class="callout"><strong>핵심 결론</strong><br>평가 하위등급이라는 사정만으로 해고가 당연히 정당해지는 것은 아닙니다. 직무수행 능력의 부족 정도와 기간, 평가의 객관성, 실질적 개선 기회 등 구체적 사정을 검토해야 합니다.</div>

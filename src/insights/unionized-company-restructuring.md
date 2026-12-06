@@ -7,7 +7,8 @@ description: "인력 구조조정의 방식에 따라 법령과 단체협약에 
 basis: "근로기준법 제24조 및 해당 사업장의 단체협약"
 refs: ["L4"]
 services: ["S08"]
-permalink: /insights/unionized-company-restructuring/
+permalink: false  # 원래 주소: /insights/unionized-company-restructuring/
+draft: true # 2026-12-06 v2 개편: 센터 제외 업무(대표 확인 후 삭제 여부 결정)
 ---
 
 <div class="callout"><strong>핵심 결론</strong><br>인력 구조조정의 방식에 따라 법령과 단체협약에 따른 협의 등 절차를 검토해야 합니다. 개별 근로관계 종료와 집단적 노사관계 쟁점을 함께 살펴야 합니다.</div>

@@ -21,6 +21,6 @@ export default {
       "@type": "PostalAddress", addressCountry: "KR",
       addressRegion: site.offices[0].region, addressLocality: site.offices[0].locality, streetAddress: site.offices[0].street,
     },
-    knowsAbout: ["직장 내 괴롭힘 외부조사", "직장 내 성희롱 외부조사", "징계조사", "징계·해고 자문", "저성과자 관리", "근로자성 분쟁", "인력 구조조정", "노동위원회 사건 대응"],
+    knowsAbout: ["직장 내 괴롭힘 외부조사", "임직원 비위 및 외부 징계조사", "징계·해고 및 인사위원회 자문", "인력관리 및 조직 내 갈등 대응", "근로자성 및 특수고용직 분쟁", "노동위원회 사건 대리"],
   },
 };
