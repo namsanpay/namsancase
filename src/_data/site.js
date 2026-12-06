@@ -41,7 +41,7 @@ export default {
 
   privacyOfficer: "",
   privacyRetention: "",
-  naverVerification: "",
+  naverVerification: "713d31e83eb98eb3c65e6e36bc8ba576b67f7d94",
   googleVerification: "",
   bingVerification: "7EBB47AF8C942B10F1826FFCE3DFAB1E",
   ga4Id: "",
