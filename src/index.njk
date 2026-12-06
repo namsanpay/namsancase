@@ -41,7 +41,7 @@ layout: base.njk
 
 <section id="services" class="wrap section">
   <p class="eyebrow">주요 업무</p>
-  <h2>6대 전문 업무</h2>
+  <h2>기업 인사분쟁 업무 분야</h2>
   <div class="svc-grid">
     {% for sv in svc %}<a class="svc-card" href="{{ sv.url }}">
       <strong>{{ sv.title }}</strong>
@@ -116,7 +116,7 @@ layout: base.njk
   "@context": "https://schema.org",
   "@graph": [
     { "@type": "WebSite", "@id": "{{ site.url }}/#website", "url": "{{ site.url }}/", "name": "{{ site.center }}", "inLanguage": "ko-KR", "publisher": { "@id": "{{ site.url }}/#org" } },
-    { "@type": "ItemList", "name": "6대 전문 업무", "itemListElement": [{% for h in home %}
+    { "@type": "ItemList", "name": "기업 인사분쟁 업무 분야", "itemListElement": [{% for h in home %}
       { "@type": "ListItem", "position": {{ loop.index }}, "name": {{ h.title | dump | safe }}, "url": "{{ site.url }}{{ h.url }}" }{% if not loop.last %},{% endif %}{% endfor %}
     ] }
   ]
