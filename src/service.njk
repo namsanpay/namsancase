@@ -66,7 +66,7 @@ eleventyComputed:
   {% if rc.length %}
   <div class="svc-sec svc-cases">
     <h2>관련 수행사례·판례</h2>
-    <ul>{% for c in rc %}<li><a href="/cases/#{{ c.id }}"><span class="tag">{{ c.type }}</span><strong>{{ c.title }}</strong><span class="f">{{ c.forum }}</span></a></li>{% endfor %}</ul>
+    <ul>{% for c in rc.slice(0, 6) %}<li><a href="/cases/#{{ c.id }}"><span class="tag">{{ c.type }}</span><strong>{{ c.title }}</strong><span class="f">{{ c.forum }}</span></a></li>{% endfor %}</ul>
     <p class="more-l"><a href="/cases/?area={{ s.id }}">이 분야 사례·해설 모두 보기 →</a></p>
   </div>
   {% endif %}
