@@ -6,18 +6,16 @@ eleventyExcludeFromCollections: true
 
 > {{ site.tagline }} {{ site.description }}
 
-{{ site.center }}는 {{ site.name }}이 운영하는 기업 측 개별 노동분쟁 서비스입니다. 고객은 기업 대표, HR·인사팀, 감사·준법 담당자입니다.
+{{ site.center }}는 {{ site.name }}이 운영하는 기업 측 인사분쟁 전문 서비스입니다. 의뢰인은 기업 대표, 인사·노무 담당 부서, 감사·준법 담당자입니다. 외부조사는 특정 결과를 전제로 하지 않으며, 조사와 후속 자문·사건 대리는 위임 범위를 구분하고 이해충돌을 점검합니다.
 
-## 주요 업무
-{% for h in home %}- [{{ h.title }}]({{ site.url }}{{ h.url }}): {{ h.lines | join(" ") }}
-{% endfor %}
-## 세부 서비스
+## 6대 전문 업무
 {% for s in svc %}- [{{ s.title }}]({{ site.url }}{{ s.url }}): {{ s.desc }}
 {% endfor %}
 ## 실무 Q&A
 {% for p in collections.posts %}- [{{ p.data.title }}]({{ site.url }}{{ p.url }})
 {% endfor %}
 ## 안내 페이지
+- [외부조사 안내]({{ site.url }}/investigation/)
 - [사례·자료실]({{ site.url }}/cases/)
 - [남산의 전문성]({{ site.url }}/expertise/)
 - [고객지원·상담]({{ site.url }}/contact/)

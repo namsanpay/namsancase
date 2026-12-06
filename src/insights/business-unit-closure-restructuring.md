@@ -7,7 +7,8 @@ description: "사업부 폐지와 근로관계 종료는 별개의 문제입니�
 basis: "근로기준법 제24조"
 refs: ["L4"]
 services: ["S08"]
-permalink: /insights/business-unit-closure-restructuring/
+permalink: false  # 원래 주소: /insights/business-unit-closure-restructuring/
+draft: true # 2026-12-06 v2 개편: 센터 제외 업무(대표 확인 후 삭제 여부 결정)
 ---
 
 <div class="callout"><strong>핵심 결론</strong><br>사업부 폐지와 근로관계 종료는 별개의 문제입니다. 재배치, 희망퇴직 등 대안을 검토하고 경영상 해고가 필요한 경우 법정 요건을 별도로 검토해야 합니다.</div>

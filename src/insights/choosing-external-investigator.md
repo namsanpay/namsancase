@@ -6,7 +6,7 @@ category: 괴롭힘
 description: "조사기관 선정 시 객관성, 담당자의 실제 조사 경험, 조사 범위, 자료 관리, 보고서의 구성과 후속 업무 범위를 함께 비교해야 합니다."
 basis: "근로기준법 제76조의3의 객관적 조사 원칙"
 refs: ["L1"]
-services: ["S01", "S02"]
+services: ["S01"]
 permalink: /insights/choosing-external-investigator/
 ---
 

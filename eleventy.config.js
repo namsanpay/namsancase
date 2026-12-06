@@ -10,6 +10,8 @@ export default function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy({ "src/.nojekyll": ".nojekyll" });
   eleventyConfig.addPassthroughCopy({ [`src/${INDEXNOW_KEY}.txt`]: `${INDEXNOW_KEY}.txt` });
   eleventyConfig.ignores.add("src/insights/_*.md");
+  // draft: true 인 글은 렌더링하지 않음(비노출 보존용)
+  eleventyConfig.addPreprocessor("drafts", "*", (data) => { if (data.draft) return false; });
   eleventyConfig.addGlobalData("buildVer", () => Date.now().toString(36));
 
   // 실무 Q&A: src/insights 폴더의 .md 파일 (파일명이 _ 로 시작하거나 draft: true 이면 제외)

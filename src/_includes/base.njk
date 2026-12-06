@@ -9,7 +9,7 @@
 <title>{{ pageTitle }}</title>
 <meta name="description" content="{{ pageDesc }}">
 <link rel="canonical" href="{{ site.url }}{{ page.url }}">
-<meta name="robots" content="index,follow,max-snippet:-1">
+<meta name="robots" content="{{ 'noindex,follow' if page.url == '/404.html' else 'index,follow,max-snippet:-1' }}">
 {% if site.naverVerification %}<meta name="naver-site-verification" content="{{ site.naverVerification }}">{% endif %}
 {% if site.googleVerification %}<meta name="google-site-verification" content="{{ site.googleVerification }}">{% endif %}
 <meta property="og:type" content="{{ 'article' if layout == 'post.njk' else 'website' }}">
@@ -49,22 +49,17 @@
         <a class="nav-a dd-t" href="/#about">서비스 소개 {{ chev | safe }}</a>
         <div class="dd-menu">
           <a href="/#about">센터 소개</a>
-          <a href="/#services">서비스 안내</a>
+          <a href="/#services">6대 전문 업무</a>
           <a href="/#situations">상황별 안내</a>
           <a href="/#process">사건 처리 흐름</a>
+          <a href="/#principles">업무 수행 원칙</a>
         </div>
       </div>
       <div class="dd">
-        <a class="nav-a dd-t" href="/#services"{% if page.url.startsWith('/investigation/') or page.url.startsWith('/dismissal/') or page.url in ['/employment-status/', '/restructuring/', '/personnel/', '/labor-commission/', '/prevention/'] %} aria-current="page"{% endif %}>주요 업무 {{ chev | safe }}</a>
-        <div class="dd-menu dd-wide">
-          <div class="dd-col">
-            <p class="dd-h">주요 업무</p>
-            {% for h in home %}<a href="{{ h.url }}">{{ h.title }}</a>{% endfor %}
-          </div>
-          <div class="dd-col">
-            <p class="dd-h">세부 서비스</p>
-            {% for s in svc %}{% if s.id in ['S01','S02','S04','S06','S09','S11'] %}<a href="{{ s.url }}">{{ s.title }}</a>{% endif %}{% endfor %}
-          </div>
+        <a class="nav-a dd-t" href="/#services"{% if page.url.startsWith('/investigation/') or page.url.startsWith('/dismissal/') or page.url in ['/employment-status/', '/personnel/', '/labor-commission/'] %} aria-current="page"{% endif %}>주요 업무 {{ chev | safe }}</a>
+        <div class="dd-menu">
+          <a href="/investigation/">외부조사 안내</a>
+          {% for h in home %}<a href="{{ h.url }}">{{ h.title }}</a>{% endfor %}
         </div>
       </div>
       <a class="nav-a" href="/cases/"{% if page.url == '/cases/' or page.url.startsWith('/insights/') %} aria-current="page"{% endif %}>사례·자료실</a>

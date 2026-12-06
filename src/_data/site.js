@@ -7,7 +7,7 @@ export default {
   url: "https://namsancase.com",
   title: "남산 인사분쟁 해결센터 | 노무법인 남산",
   tagline: "기업의 인사분쟁, 조사부터 해결까지.",
-  description: "직장 내 괴롭힘·성희롱 외부조사, 징계·해고, 저성과자 관리, 근로자성 분쟁, 인력 구조조정 및 노동위원회 대응.",
+  description: "직장 내 괴롭힘 외부조사, 임직원 비위·징계조사, 징계·해고 자문, 인력관리 및 조직 내 갈등 대응, 근로자성 분쟁, 노동위원회 사건 대리.",
 
   phone: "02-585-7747~8",
   email: "namsan@namsanhr.com",
@@ -23,7 +23,7 @@ export default {
     { label: "당진 지사", region: "충청남도", locality: "당진시", street: "무수동로 20 홍헌빌딩 3층", address: "충남 당진시 무수동로 20 홍헌빌딩 3층", phone: "041-357-7955~6", fax: "041-357-7743" },
   ],
 
-  categories: ["괴롭힘", "성희롱", "징계조사", "저성과자", "근로자성", "구조조정", "노동위원회"],
+  categories: ["괴롭힘", "징계조사", "근로자성", "노동위원회"],
 
   privacyOfficer: "",
   privacyRetention: "",

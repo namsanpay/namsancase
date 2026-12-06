@@ -2,12 +2,6 @@
 layout: base.njk
 ---
 {% set arr %}<svg class="arr" viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M4.5 2.5 8 6l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>{% endset %}
-{% set groups = [
-  { id: "investigation", label: "외부조사", h: "신고와 비위 의혹, 사실관계부터 확인합니다" },
-  { id: "dismissal", label: "징계·해고", h: "징계·해고와 근로관계 종료를 검토합니다" },
-  { id: "dispute", label: "기업 인사분쟁", h: "근로자성·구조조정·인사조치 분쟁에 대응합니다" },
-  { id: "commission", label: "노동위원회·예방", h: "노동위원회 사건과 분쟁 예방" }
-] %}
 <section class="hero" aria-labelledby="hero-title">
   <picture>
     <source type="image/webp" srcset="/assets/brand/hero-namsan.webp">
@@ -17,10 +11,10 @@ layout: base.njk
     <div class="hero-copy">
       <p class="hero-kicker">{{ site.center }} · 노무법인 남산</p>
       <h1 class="hero-title" id="hero-title"><span class="sr-only">{{ site.center }} — </span>기업의 인사분쟁,<br><span class="gold">조사부터 해결까지.</span></h1>
-      <p class="hero-lead">직장 내 괴롭힘·성희롱 조사, 징계·해고, 저성과자 관리, 근로자성 분쟁, 인력 구조조정 및 노동위원회 대응까지 기업의 인사분쟁을 신속하고 정확하게 해결합니다.</p>
+      <p class="hero-lead">직장 내 괴롭힘 외부조사, 임직원 비위 및 징계조사, 징계·해고, 인력관리와 조직 내 갈등, 근로자성 분쟁 및 노동위원회 사건 대응. 노무법인 남산이 기업의 인사문제에 구체적인 해결방안을 제시합니다.</p>
       <div class="hero-cta">
         <a class="btn btn-light" href="/contact/#consult">상담 신청</a>
-        <a class="btn btn-outline" href="/#services">서비스 안내</a>
+        <a class="btn btn-outline" href="/#services">주요 업무 보기</a>
       </div>
     </div>
   </div>
@@ -36,42 +30,37 @@ layout: base.njk
 <section id="about" class="wrap section about">
   <div class="about-head">
     <p class="eyebrow">센터 소개</p>
-    <h2>{{ site.name }}의 기업 측<br class="br-d"> 인사분쟁 전문 센터</h2>
+    <h2>기업 인사분쟁에 특화된<br class="br-d"> 전문 노무서비스</h2>
   </div>
   <div class="about-body">
-    <p>노무법인 남산의 인사분쟁 해결센터는 기업에서 발생하는 직장 내 괴롭힘·성희롱 신고, 임직원 비위, 징계 및 해고, 근로자성 분쟁, 인력 구조조정과 노동위원회 사건에 대응하기 위한 전문 서비스입니다.</p>
-    <p>기업이 당면한 문제를 확인하고 필요한 사실관계 조사, 법률 검토, 인사조치 및 분쟁 대응의 범위를 제시합니다. 외부조사를 의뢰받는 경우 특정 결론을 전제로 하지 않고 사실과 자료에 기초하여 조사합니다.</p>
+    <p><strong>남산 인사분쟁 해결센터</strong>는 기업의 인사관리 과정에서 발생하는 복합적인 분쟁을 다루는 노무법인 남산의 전문 서비스입니다. 신고 접수와 사실관계 확인 단계부터 인사규정 및 법률 검토, 인사조치, 노동위원회 등 후속 분쟁에 이르기까지 각 사건에 필요한 업무를 수행합니다.</p>
+    <p>같은 행위라도 당사자의 지위, 업무 내용, 발생 경위, 조직에 미친 영향과 회사의 기존 인사관리 방식에 따라 법률적 판단과 필요한 조치가 달라집니다. 외부조사, 징계, 근로관계 종료와 노동위원회 분쟁은 서로 이어지므로 초기 단계의 사실관계 정리와 절차 설계가 중요합니다.</p>
+    <p>외부조사는 독립성과 객관성을 전제로 하며, 특정한 결과를 정해 두고 진행하지 않습니다. 회사의 후속 인사조치 자문이나 사건 대리는 조사와 별개의 업무로 범위를 정하고 이해충돌을 점검합니다.</p>
   </div>
 </section>
 
 <section id="services" class="wrap section">
-  <p class="eyebrow">서비스 안내</p>
-  <h2>사건의 종류에 맞는 업무를 맡깁니다</h2>
-  {% for g in groups %}
-  <div class="svc-group" id="{{ g.id }}">
-    <h3 class="svc-group-h"><span>{{ g.label }}</span>{{ g.h }}</h3>
-    <div class="svc-grid">
-      {% for s in svc %}{% if (s.group == g.id) or (g.id == "commission" and s.group == "prevention") %}
-      <a class="svc-card" href="{{ s.url }}">
-        <strong>{{ s.title }}</strong>
-        <span>{{ s.desc }}</span>
-      </a>
-      {% endif %}{% endfor %}
-    </div>
+  <p class="eyebrow">주요 업무</p>
+  <h2>6대 전문 업무</h2>
+  <div class="svc-grid">
+    {% for sv in svc %}<a class="svc-card" href="{{ sv.url }}">
+      <strong>{{ sv.title }}</strong>
+      <span>{{ sv.card | join(" ") }}</span>
+    </a>
+    {% endfor %}
   </div>
-  {% endfor %}
 </section>
 
 <section id="situations" class="wrap section">
   <p class="eyebrow">상황별 안내</p>
-  <h2>지금 회사에 어떤 일이 생겼나요?</h2>
+  <h2>기업의 상황에 맞는 대응</h2>
   <ul class="situations">
-    <li><a href="/investigation/harassment/"><strong>신고가 접수됨</strong><span>직장 내 괴롭힘 외부조사</span></a></li>
-    <li><a href="/investigation/disciplinary/"><strong>직원 비위 의혹</strong><span>임직원 비위 및 외부 징계조사</span></a></li>
-    <li><a href="/dismissal/performance/"><strong>저성과자 관리</strong><span>저성과자 관리·PIP 및 해고 자문</span></a></li>
-    <li><a href="/restructuring/"><strong>인력감축 계획</strong><span>기업 인력 구조조정·희망퇴직·정리해고</span></a></li>
-    <li><a href="/employment-status/"><strong>프리랜서 계약 종료</strong><span>근로자성·특수고용직 분쟁</span></a></li>
-    <li><a href="/labor-commission/"><strong>노동위원회 구제신청 접수</strong><span>기업 측 노동위원회 사건 대응</span></a></li>
+    <li><a href="/investigation/harassment/"><strong>괴롭힘 신고가 접수되었거나 기존 조사에 이의가 제기되었습니다</strong><span>직장 내 괴롭힘 외부조사</span></a></li>
+    <li><a href="/investigation/disciplinary/"><strong>내부감사 과정에서 임직원의 비위 의혹이 발견되었습니다</strong><span>임직원 비위 및 외부 징계조사</span></a></li>
+    <li><a href="/dismissal/disciplinary/"><strong>인사위원회를 열거나 징계 수준을 정해야 합니다</strong><span>징계·해고 및 인사위원회 자문</span></a></li>
+    <li><a href="/personnel/"><strong>구성원 간 갈등이나 복무·건강 문제로 인력 운영이 어렵습니다</strong><span>인력관리 및 조직 내 갈등 대응</span></a></li>
+    <li><a href="/employment-status/"><strong>위탁계약자의 근로자성 주장이나 계약 종료 분쟁이 생겼습니다</strong><span>근로자성 및 특수고용직 분쟁</span></a></li>
+    <li><a href="/labor-commission/"><strong>노동위원회 구제신청서나 출석 요청을 받았습니다</strong><span>노동위원회 사건 대리</span></a></li>
   </ul>
 </section>
 
@@ -79,13 +68,23 @@ layout: base.njk
   <p class="eyebrow">사건 처리 흐름</p>
   <h2>상담부터 분쟁 대응까지</h2>
   <ol class="steps">
-    <li><span class="step-no">STEP 1</span><strong>초기 상담</strong></li>
-    <li><span class="step-no">STEP 2</span><strong>사실관계 및 법률 쟁점 확인</strong></li>
-    <li><span class="step-no">STEP 3</span><strong>외부조사 또는 자문</strong></li>
-    <li><span class="step-no">STEP 4</span><strong>후속조치</strong></li>
-    <li><span class="step-no">STEP 5</span><strong>분쟁 대응</strong></li>
+    <li><span class="step-no">STEP 1</span><strong>초기 상담 및 사건 분석</strong></li>
+    <li><span class="step-no">STEP 2</span><strong>조사·자문·사건 대리 범위 확정</strong></li>
+    <li><span class="step-no">STEP 3</span><strong>자료 및 법률 검토</strong></li>
+    <li><span class="step-no">STEP 4</span><strong>조사보고서·자문의견 또는 사건 대응</strong></li>
+    <li><span class="step-no">STEP 5</span><strong>필요한 후속조치 검토</strong></li>
   </ol>
-  <p class="note">조사와 후속 자문 계약 범위는 구분하며 이해충돌을 점검합니다.</p>
+  <p class="note">구체적인 업무 범위는 사건별로 협의합니다. 조사와 후속 자문·사건 대리는 위임 범위를 구분하고 이해충돌을 점검합니다.</p>
+</section>
+
+<section id="principles" class="wrap section">
+  <p class="eyebrow">업무 수행 원칙</p>
+  <h2>남산의 업무 수행 원칙</h2>
+  <ol class="principles">
+    <li><strong>사실과 법률을 구분합니다</strong><span>확인된 사실, 당사자의 주장, 확인되지 않은 사항을 나누어 사건의 핵심 쟁점을 정리합니다.</span></li>
+    <li><strong>기업의 의사결정을 지원합니다</strong><span>가능한 조치와 각각의 법률적 요건, 예상되는 분쟁을 함께 검토해 회사가 상황에 맞는 결정을 내릴 수 있도록 자문합니다.</span></li>
+    <li><strong>사건의 전후 과정을 연결합니다</strong><span>조사 결과와 인사조치의 근거가 일관되도록 검토하고, 분쟁이 생기면 적법한 위임 범위 안에서 후속 대응을 수행합니다. 조사자의 독립성과 이해충돌은 별도로 점검합니다.</span></li>
+  </ol>
 </section>
 
 {% if collections.posts.length %}
@@ -105,7 +104,7 @@ layout: base.njk
     <div>
       <p class="consult-role">{{ site.center }}</p>
       <p class="consult-name">기업 사건 상담 및 의뢰</p>
-      <p>사건의 종류와 진행 단계에 따라 필요한 업무를 상담할 수 있습니다.</p>
+      <p>사건의 진행 단계와 필요한 업무에 따라 상담합니다. 신고서, 인사규정, 기존 조치 경위 등 준비 가능한 자료의 종류를 알려 주시면 업무 범위를 협의할 수 있습니다. 최초 상담에서는 불필요한 개인정보나 민감한 자료를 요청하지 않습니다.</p>
       <p>전화 <a href="tel:{{ site.phone.split('~')[0] }}">{{ site.phone }}</a> · 이메일 <a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
     </div>
     <a class="btn btn-light" href="/contact/">상담 신청</a>
@@ -117,7 +116,7 @@ layout: base.njk
   "@context": "https://schema.org",
   "@graph": [
     { "@type": "WebSite", "@id": "{{ site.url }}/#website", "url": "{{ site.url }}/", "name": "{{ site.center }}", "inLanguage": "ko-KR", "publisher": { "@id": "{{ site.url }}/#org" } },
-    { "@type": "ItemList", "name": "주요 업무", "itemListElement": [{% for h in home %}
+    { "@type": "ItemList", "name": "6대 전문 업무", "itemListElement": [{% for h in home %}
       { "@type": "ListItem", "position": {{ loop.index }}, "name": {{ h.title | dump | safe }}, "url": "{{ site.url }}{{ h.url }}" }{% if not loop.last %},{% endif %}{% endfor %}
     ] }
   ]

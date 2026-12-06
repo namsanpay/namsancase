@@ -7,7 +7,8 @@ description: "신고 대상자의 직위에 관계없이 사실 확인과 피해
 basis: "남녀고용평등법 제14조"
 refs: ["L2"]
 services: ["S02"]
-permalink: /insights/executive-sexual-harassment-investigation/
+permalink: false  # 원래 주소: /insights/executive-sexual-harassment-investigation/
+draft: true # 2026-12-06 v2 개편: 센터 제외 업무(대표 확인 후 삭제 여부 결정)
 ---
 
 <div class="callout"><strong>핵심 결론</strong><br>신고 대상자의 직위에 관계없이 사실 확인과 피해 주장 근로자 보호가 필요합니다. 조사 담당자의 이해관계 및 조사 결과 보고 체계를 고려해야 합니다.</div>

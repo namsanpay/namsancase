@@ -1,0 +1,21 @@
+---
+pagination:
+  data: moved
+  size: 1
+  alias: m
+permalink: "{{ m.from }}"
+eleventyExcludeFromCollections: true
+---
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>{{ m.label }} 안내가 이동했습니다 | {{ site.center }}</title>
+<meta name="robots" content="noindex,follow">
+<link rel="canonical" href="{{ site.url }}{{ m.to }}">
+<meta http-equiv="refresh" content="0; url={{ m.to }}">
+</head>
+<body>
+<p>{{ m.label }} 안내는 <a href="{{ m.to }}">{{ m.toLabel }}</a> 페이지로 옮겼습니다.</p>
+</body>
+</html>
