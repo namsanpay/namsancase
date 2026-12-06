@@ -17,7 +17,7 @@ permalink: /contact/
       <p>{{ site.name }}</p>
       <div class="contact-info">
         {% if site.contact.name %}<p>담당 {{ site.contact.name }}</p>{% endif %}
-        {% if site.hotline %}<p>대표노무사 직통 <a href="tel:{{ site.hotline }}">{{ site.hotline }}</a></p>{% endif %}
+        {% if site.hotline %}<p>담당노무사 직통 <a href="tel:{{ site.hotline }}">{{ site.hotline }}</a></p>{% endif %}
         <p>대표전화 <a href="tel:{{ (site.contact.phone or site.phone).split('~')[0] }}">{{ site.contact.phone or site.phone }}</a></p>
         <p>이메일 <a href="mailto:{{ site.contact.email or site.email }}">{{ site.contact.email or site.email }}</a></p>
         <p>상담시간 {{ site.hours }}</p>
