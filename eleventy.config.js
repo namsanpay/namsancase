@@ -9,6 +9,7 @@ export default function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy({ "src/favicon.ico": "favicon.ico" });
   eleventyConfig.addPassthroughCopy({ "src/.nojekyll": ".nojekyll" });
   eleventyConfig.addPassthroughCopy({ [`src/${INDEXNOW_KEY}.txt`]: `${INDEXNOW_KEY}.txt` });
+  eleventyConfig.addPassthroughCopy({ "src/google2bae47f666818e21.html": "google2bae47f666818e21.html" });
   eleventyConfig.ignores.add("src/insights/_*.md");
   // draft: true 인 글은 렌더링하지 않음(비노출 보존용)
   eleventyConfig.addPreprocessor("drafts", "*", (data) => { if (data.draft) return false; });
