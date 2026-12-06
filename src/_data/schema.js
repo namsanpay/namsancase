@@ -15,7 +15,7 @@ export default {
     description: site.description,
     telephone: tel(site.phone),
     email: site.email,
-    sameAs: [site.mainSite, site.paySite],
+    sameAs: [site.mainSite, site.paySite, site.kakao].filter(Boolean),
     areaServed: { "@type": "Country", name: "대한민국" },
     address: {
       "@type": "PostalAddress", addressCountry: "KR",

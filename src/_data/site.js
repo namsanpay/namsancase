@@ -6,7 +6,8 @@ export default {
   centerEn: "NAMSAN DISPUTE RESOLUTION CENTER",
   url: "https://namsancase.com",
   updated: "2026. 12. 6.",
-  hotline: "010-7561-3800", // 담당노무사 직통(듀얼번호)
+  hotline: "010-7561-3800", // 법인 상담 휴대폰(듀얼번호)
+  kakao: "https://pf.kakao.com/_jYxhxmX", // 카카오톡 채널 (비즈니스 심사 중, 2026.12.6)
   team: [
     { name: "정규형", title: "대표노무사", area: "노동위원회 사건, 집단적 노사관계", url: "/labor-commission/" },
     { name: "임동환", title: "부대표 · 공인노무사", area: "직장 내 괴롭힘 외부조사", url: "/investigation/harassment/" },
