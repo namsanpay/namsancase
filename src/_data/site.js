@@ -5,7 +5,7 @@ export default {
   center: "남산 인사분쟁 해결센터",
   centerEn: "NAMSAN DISPUTE RESOLUTION CENTER",
   url: "https://namsancase.com",
-  reviewer: "노무법인 남산 공인노무사", // 작성·검토 노무사 이름 — 대표 확정 후 기재
+  reviewer: "정규형",
   updated: "2026. 12. 6.",
   updatedISO: "2026-12-06",
   title: "남산 인사분쟁 해결센터 | 노무법인 남산",

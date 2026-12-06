@@ -2,6 +2,7 @@
 export default [
   {
     "id": "S01",
+    "author": "임동환",
     "url": "/investigation/harassment/",
     "icon": "people",
     "title": "직장 내 괴롭힘 외부조사",
@@ -110,6 +111,7 @@ export default [
   },
   {
     "id": "S03",
+    "author": "서동운",
     "url": "/investigation/disciplinary/",
     "icon": "clipboard",
     "title": "임직원 비위 및 외부 징계조사",
@@ -194,6 +196,7 @@ export default [
   },
   {
     "id": "S04",
+    "author": "김민주",
     "url": "/dismissal/disciplinary/",
     "icon": "gavel",
     "title": "징계·해고 및 인사위원회 자문",
@@ -286,6 +289,7 @@ export default [
   },
   {
     "id": "S09",
+    "author": "배민지",
     "url": "/personnel/",
     "icon": "group",
     "title": "인력관리 및 조직 내 갈등 대응",
@@ -382,6 +386,7 @@ export default [
   },
   {
     "id": "S07",
+    "author": "박주희",
     "url": "/employment-status/",
     "icon": "scales",
     "title": "근로자성 및 특수고용직 분쟁",
@@ -478,6 +483,7 @@ export default [
   },
   {
     "id": "S10",
+    "author": "한동욱",
     "url": "/labor-commission/",
     "icon": "court",
     "title": "노동위원회 사건 대리",
