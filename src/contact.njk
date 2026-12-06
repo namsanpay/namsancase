@@ -20,7 +20,7 @@ permalink: /contact/
         <p>대표전화 <a href="tel:{{ (site.contact.phone or site.phone).split('~')[0] }}">{{ site.contact.phone or site.phone }}</a></p>
         {% if site.hotline %}<p>휴대폰 <a href="tel:{{ site.hotline }}">{{ site.hotline }}</a></p>{% endif %}
         <p>이메일 <a href="mailto:{{ site.contact.email or site.email }}">{{ site.contact.email or site.email }}</a></p>
-        {% if site.kakao %}<p>카카오톡 <a href="{{ site.kakao }}" target="_blank" rel="noopener">남산 인사분쟁 해결센터 채널</a></p>{% endif %}
+        {% if site.kakao %}<p>카카오톡 <a href="{{ site.kakao }}" target="_blank" rel="noopener">노무법인 남산</a></p>{% endif %}
         <p>상담시간 {{ site.hours }}</p>
       </div>
     </div>
