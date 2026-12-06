@@ -103,7 +103,7 @@ eleventyComputed:
   "@context": "https://schema.org",
   "@graph": [
     { "@type": "Service", "name": {{ s.title | dump | safe }}, "description": {{ s.summary | dump | safe }}, "provider": { "@id": "{{ site.url }}/#org" }, "areaServed": "대한민국", "url": "{{ site.url }}{{ s.url }}" },
-    { "@type": "WebPage", "url": "{{ site.url }}{{ s.url }}", "name": {{ s.title | dump | safe }}, "dateModified": "{{ site.updatedISO }}", "author": { "@type": "Person", "name": {{ s.author | dump | safe }}, "jobTitle": "공인노무사", "worksFor": { "@id": "{{ site.url }}/#org" } }, "reviewedBy": { "@type": "Person", "name": {{ site.reviewer | dump | safe }}, "jobTitle": "대표 공인노무사", "worksFor": { "@id": "{{ site.url }}/#org" } }, "about": {{ s.title | dump | safe }} },
+    { "@type": "WebPage", "url": "{{ site.url }}{{ s.url }}", "name": {{ s.title | dump | safe }}, "dateModified": "{{ site.updatedISO }}", "author": { "@type": "Person", "name": {{ s.author | dump | safe }}, "jobTitle": {{ ("대표 공인노무사" if s.author == "정규형" else "공인노무사") | dump | safe }}, "worksFor": { "@id": "{{ site.url }}/#org" } }, "about": {{ s.title | dump | safe }} },
     {% if s.faq and s.faq.length %}{ "@type": "FAQPage", "mainEntity": [{% for f in s.faq %}
       { "@type": "Question", "name": {{ f.q | dump | safe }}, "acceptedAnswer": { "@type": "Answer", "text": {{ f.a | dump | safe }} } }{% if not loop.last %},{% endif %}{% endfor %}
     ] },{% endif %}
