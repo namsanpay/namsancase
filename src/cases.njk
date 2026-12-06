@@ -1,0 +1,47 @@
+---
+layout: base.njk
+title: 사례·자료실
+description: 남산 인사분쟁 해결센터의 업무 수행사례와 기업 인사노무 실무 Q&A. 사례는 고객사가 특정되지 않도록 익명화하고 공개 가능 여부를 확인한 뒤 게시합니다.
+permalink: /cases/
+---
+<div class="sub-hero"><nav class="crumbs wrap" aria-label="위치"><a href="/">홈</a> › <span>사례·자료실</span></nav>
+<section class="wrap page-head">
+  <p class="eyebrow">사례·자료실</p>
+  <h1>사례·자료실</h1>
+  <p>업무 수행사례와 기업이 자주 묻는 인사노무 실무 Q&amp;A를 모았습니다.</p>
+</section></div>
+
+<section class="wrap section" id="cases">
+  <p class="eyebrow">업무 수행사례</p>
+  <h2>수행사례</h2>
+  <div class="cases-note">
+    <p>수행사례는 고객사가 특정되지 않도록 익명화하고, 실제 사건 자료와 대조해 공개 가능 여부를 확인한 뒤 순차적으로 게시합니다. 확인되지 않은 결과·인원·기간은 싣지 않습니다.</p>
+  </div>
+  <ul class="case-areas">
+    {% for h in home %}<li><a href="{{ h.url }}">{% set ic = h.icon %}{% include "icon.njk" %}<strong>{{ h.title }}</strong><span>{{ h.lines[0] }} {{ h.lines[1] }}</span></a></li>
+    {% endfor %}
+  </ul>
+</section>
+
+<section class="wrap section" id="library">
+  <div class="section-head">
+    <div><p class="eyebrow">자료실</p><h2>기업 인사노무 실무 Q&amp;A</h2></div>
+    <a class="more" href="/insights/">분류별로 보기 →</a>
+  </div>
+  <ul class="post-list">
+    {% for p in collections.posts %}<li><a href="{{ p.url }}"><span class="cat">{{ p.data.category }}</span><span class="post-title">{{ p.data.title }}</span></a></li>
+    {% endfor %}
+  </ul>
+</section>
+
+<section class="wrap section section-last">
+  <div class="consult-box">
+    <div>
+      <p class="consult-role">{{ site.center }}</p>
+      <p class="consult-name">기업 사건 상담 및 의뢰</p>
+      <p>사건의 종류와 진행 단계에 따라 필요한 업무를 상담할 수 있습니다.</p>
+      <p>전화 <a href="tel:{{ site.phone.split('~')[0] }}">{{ site.phone }}</a> · 이메일 <a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+    </div>
+    <a class="btn btn-gold" href="/contact/#consult">상담 신청</a>
+  </div>
+</section>

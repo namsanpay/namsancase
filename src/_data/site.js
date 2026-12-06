@@ -2,10 +2,10 @@
 // 연락처는 노무법인 남산 공식 대표 연락처(남산PAY와 동일). 사건 담당 노무사가 정해지면 contact.name 등을 채웁니다.
 export default {
   name: "노무법인 남산",
-  center: "남산 개별분쟁 해결센터",
-  brand: "NAMSAN CASE",
+  center: "남산 인사분쟁 해결센터",
+  centerEn: "NAMSAN DISPUTE RESOLUTION CENTER",
   url: "https://namsancase.com",
-  title: "남산 개별분쟁 해결센터 | 노무법인 남산",
+  title: "남산 인사분쟁 해결센터 | 노무법인 남산",
   tagline: "기업의 인사분쟁, 조사부터 해결까지.",
   description: "직장 내 괴롭힘·성희롱 외부조사, 징계·해고, 저성과자 관리, 근로자성 분쟁, 인력 구조조정 및 노동위원회 대응.",
 

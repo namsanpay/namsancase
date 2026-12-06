@@ -1,27 +1,53 @@
 ---
 layout: base.njk
 ---
+{% set arr %}<svg class="arr" viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M4.5 2.5 8 6l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>{% endset %}
 {% set groups = [
   { id: "investigation", label: "외부조사", h: "신고와 비위 의혹, 사실관계부터 확인합니다" },
   { id: "dismissal", label: "징계·해고", h: "징계·해고와 근로관계 종료를 검토합니다" },
   { id: "dispute", label: "기업 인사분쟁", h: "근로자성·구조조정·인사조치 분쟁에 대응합니다" },
   { id: "commission", label: "노동위원회·예방", h: "노동위원회 사건과 분쟁 예방" }
 ] %}
-<section class="hero">
+<section class="hero" aria-labelledby="hero-title">
+  <div class="hero-main">
+  <div class="hero-bg">
+    <picture>
+      <source type="image/webp" srcset="/assets/img/namsan-hero-m.webp 960w, /assets/img/namsan-hero.webp 1984w" sizes="(max-width: 900px) 100vw, 64vw">
+      <img src="/assets/img/namsan-hero.jpg" alt="한옥 지붕 너머로 보이는 남산서울타워와 신록" width="1984" height="1100" fetchpriority="high" decoding="async">
+    </picture>
+  </div>
   <div class="wrap hero-inner">
-    <p class="hero-kicker">{{ site.name }} · {{ site.center }}</p>
-    <h1 class="hero-title">기업의 인사분쟁,<br>조사부터 해결까지.</h1>
-    <p class="hero-lead">노무법인 남산의 개별분쟁 해결센터는 기업에서 발생하는 직장 내 괴롭힘·성희롱 신고, 임직원 비위, 징계 및 해고, 근로자성 분쟁, 인력 구조조정과 노동위원회 사건에 대응하기 위한 전문 서비스입니다.</p>
-    <p class="hero-lead">기업이 당면한 문제를 확인하고 필요한 사실관계 조사, 법률 검토, 인사조치 및 분쟁 대응의 범위를 제시합니다. 외부조사를 의뢰받는 경우 특정 결론을 전제로 하지 않고 사실과 자료에 기초하여 조사합니다.</p>
+    <p class="hero-kicker"><span class="kicker-line" aria-hidden="true"></span>기업의 인사분쟁 해결 전문센터</p>
+    <h1 class="hero-title" id="hero-title"><span class="sr-only">{{ site.center }} — </span>기업의 인사분쟁,<br><em>조사부터 해결까지.</em></h1>
+    <p class="hero-lead">직장 내 괴롭힘·성희롱 조사, 징계·해고, 저성과자 관리,<br class="br-d"> 근로자성 분쟁, 인력 구조조정 및 노동위원회 대응까지<br class="br-d"> 기업의 인사분쟁을 신속하고 정확하게 해결합니다.</p>
     <div class="hero-cta">
-      <a class="btn btn-light" href="/contact/">기업 사건 상담 및 의뢰</a>
-      <a class="btn btn-outline" href="/insights/">실무 Q&amp;A 보기</a>
+      <a class="btn btn-gold btn-lg" href="/contact/#consult">상담 신청 {{ arr | safe }}</a>
+      <a class="btn btn-line btn-lg" href="/#services">서비스 안내 {{ arr | safe }}</a>
     </div>
+  </div>
+  </div>
+  <div class="hero-areas">
+    <h2 class="sr-only">주요 업무</h2>
+    <ul class="wrap areas">
+      {% for h in home %}<li><a href="{{ h.url }}">{% set ic = h.icon %}{% include "icon.njk" %}<strong>{{ h.title }}</strong><span>{{ h.lines[0] }}<br>{{ h.lines[1] }}</span></a></li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
+
+<section id="about" class="wrap section about">
+  <div class="about-head">
+    <p class="eyebrow">센터 소개</p>
+    <h2>{{ site.name }}의 기업 측<br class="br-d"> 인사분쟁 전문 센터</h2>
+  </div>
+  <div class="about-body">
+    <p>노무법인 남산의 인사분쟁 해결센터는 기업에서 발생하는 직장 내 괴롭힘·성희롱 신고, 임직원 비위, 징계 및 해고, 근로자성 분쟁, 인력 구조조정과 노동위원회 사건에 대응하기 위한 전문 서비스입니다.</p>
+    <p>기업이 당면한 문제를 확인하고 필요한 사실관계 조사, 법률 검토, 인사조치 및 분쟁 대응의 범위를 제시합니다. 외부조사를 의뢰받는 경우 특정 결론을 전제로 하지 않고 사실과 자료에 기초하여 조사합니다.</p>
   </div>
 </section>
 
 <section id="services" class="wrap section">
-  <p class="eyebrow">핵심 서비스</p>
+  <p class="eyebrow">서비스 안내</p>
   <h2>사건의 종류에 맞는 업무를 맡깁니다</h2>
   {% for g in groups %}
   <div class="svc-group" id="{{ g.id }}">
@@ -84,6 +110,18 @@ layout: base.njk
       <p>사건의 종류와 진행 단계에 따라 필요한 업무를 상담할 수 있습니다.</p>
       <p>전화 <a href="tel:{{ site.phone.split('~')[0] }}">{{ site.phone }}</a> · 이메일 <a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
     </div>
-    <a class="btn btn-light" href="/contact/">상담 안내 보기</a>
+    <a class="btn btn-gold" href="/contact/">상담 신청</a>
   </div>
 </section>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    { "@type": "WebSite", "@id": "{{ site.url }}/#website", "url": "{{ site.url }}/", "name": "{{ site.center }}", "inLanguage": "ko-KR", "publisher": { "@id": "{{ site.url }}/#org" } },
+    { "@type": "ItemList", "name": "주요 업무", "itemListElement": [{% for h in home %}
+      { "@type": "ListItem", "position": {{ loop.index }}, "name": {{ h.title | dump | safe }}, "url": "{{ site.url }}{{ h.url }}" }{% if not loop.last %},{% endif %}{% endfor %}
+    ] }
+  ]
+}
+</script>

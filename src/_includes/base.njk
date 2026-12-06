@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0c2137">
 {% set pageTitle = (title + " | " + site.center) if title else site.title %}
 {% set pageDesc = description or site.description %}
 <title>{{ pageTitle }}</title>
@@ -24,30 +25,65 @@
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" href="/assets/brand/mark.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+{% if page.url == "/" %}<link rel="preload" as="image" href="/assets/img/namsan-hero.webp" imagesrcset="/assets/img/namsan-hero-m.webp 960w, /assets/img/namsan-hero.webp 1984w" imagesizes="(max-width: 900px) 100vw, 64vw" type="image/webp">{% endif %}
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/style.css?v={{ buildVer }}">
 <script type="application/ld+json">{{ schema.org | dump | safe }}</script>
 {% if site.ga4Id %}<script async src="https://www.googletagmanager.com/gtag/js?id={{ site.ga4Id }}"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','{{ site.ga4Id }}');</script>{% endif %}
 {% block head %}{% endblock %}
 </head>
-<body>
+<body class="{{ 'is-home' if page.url == '/' else 'is-sub' }}">
 <a class="skip" href="#content">본문 바로가기</a>
-{% set brandHtml %}<img class="brand-mark" src="/assets/brand/namsan-mark.svg" alt="" width="44" height="42"><span class="brand-text"><span class="brand-ko" aria-hidden="true"><i data-c="노"></i><i data-c="무"></i><i data-c="법"></i><i data-c="인"></i><span class="sp"></span><i data-c="남"></i><i data-c="산"></i></span><span class="brand-pay">NAMSAN CASE</span></span>{% endset %}
+{% set chev %}<svg class="chev" viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M3 4.5 6 7.5l3-3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>{% endset %}
+{% set arr %}<svg class="arr" viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M4.5 2.5 8 6l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>{% endset %}
 <header class="site-header">
+  <div class="wrap util">
+    <nav class="util-links" aria-label="노무법인 남산 관련 사이트">
+      <a href="{{ site.mainSite }}" rel="noopener">노무법인 남산</a>
+      <span class="util-bar" aria-hidden="true"></span>
+      <a class="util-pay" href="{{ site.paySite }}" rel="noopener">남산PAY {{ arr | safe }}</a>
+    </nav>
+  </div>
   <div class="wrap header-inner">
-    <a class="brand" href="/" aria-label="{{ site.center }} 홈 · {{ site.name }}">{{ brandHtml | safe }}<span class="brand-sub">개별분쟁 해결센터</span></a>
+    <a class="brand" href="/" aria-label="{{ site.center }} 홈 ({{ site.name }})">
+      <img class="brand-logo" src="/assets/brand/namsan-logo-white.png" alt="노무법인 남산" width="1200" height="244">
+      <span class="brand-div" aria-hidden="true"></span>
+      <span class="brand-center"><strong><span class="bc-w">남산</span> 인사분쟁 해결센터</strong><span class="bc-en" lang="en">{{ site.centerEn }}</span></span>
+    </a>
     <button type="button" class="menu-btn" aria-expanded="false" aria-controls="site-nav" aria-label="메뉴 열기"><span></span><span></span><span></span></button>
     <nav aria-label="주요 메뉴" class="nav" id="site-nav">
-      <a href="/#investigation"{% if page.url.startsWith('/investigation/') %} aria-current="page"{% endif %}>외부조사</a>
-      <a href="/#dismissal"{% if page.url.startsWith('/dismissal/') %} aria-current="page"{% endif %}>징계·해고</a>
-      <a href="/#dispute"{% if page.url in ['/employment-status/', '/restructuring/', '/personnel/'] %} aria-current="page"{% endif %}>기업 인사분쟁</a>
-      <a href="/labor-commission/"{% if page.url == '/labor-commission/' %} aria-current="page"{% endif %}>노동위원회</a>
-      <a href="/insights/"{% if page.url.startsWith('/insights/') %} aria-current="page"{% endif %}>실무 Q&amp;A</a>
-      <a class="btn btn-primary btn-sm" href="/contact/">상담</a>
+      <div class="dd">
+        <a class="nav-a dd-t" href="/#about">서비스 소개 {{ chev | safe }}</a>
+        <div class="dd-menu">
+          <a href="/#about">센터 소개</a>
+          <a href="/#services">서비스 안내</a>
+          <a href="/#situations">상황별 안내</a>
+          <a href="/#process">사건 처리 흐름</a>
+        </div>
+      </div>
+      <div class="dd">
+        <a class="nav-a dd-t" href="/#services"{% if page.url.startsWith('/investigation/') or page.url.startsWith('/dismissal/') or page.url in ['/employment-status/', '/restructuring/', '/personnel/', '/labor-commission/', '/prevention/'] %} aria-current="page"{% endif %}>주요 업무 {{ chev | safe }}</a>
+        <div class="dd-menu dd-wide">
+          <div class="dd-col">
+            <p class="dd-h">주요 업무</p>
+            {% for h in home %}<a href="{{ h.url }}">{{ h.title }}</a>{% endfor %}
+          </div>
+          <div class="dd-col">
+            <p class="dd-h">세부 서비스</p>
+            {% for s in svc %}{% if s.id in ['S01','S02','S04','S06','S09','S11'] %}<a href="{{ s.url }}">{{ s.title }}</a>{% endif %}{% endfor %}
+          </div>
+        </div>
+      </div>
+      <a class="nav-a" href="/cases/"{% if page.url == '/cases/' or page.url.startsWith('/insights/') %} aria-current="page"{% endif %}>사례·자료실</a>
+      <a class="nav-a" href="/expertise/"{% if page.url == '/expertise/' %} aria-current="page"{% endif %}>남산의 전문성</a>
+      <a class="nav-a" href="/contact/"{% if page.url == '/contact/' %} aria-current="page"{% endif %}>고객지원</a>
+      <a class="btn btn-gold nav-cta" href="/contact/#consult">상담 신청</a>
+      <div class="nav-sites">
+        <a href="{{ site.mainSite }}" rel="noopener">노무법인 남산</a>
+        <a href="{{ site.paySite }}" rel="noopener">남산PAY 급여아웃소싱</a>
+      </div>
     </nav>
   </div>
 </header>
@@ -55,27 +91,28 @@
 {{ content | safe }}
 </main>
 <footer class="site-footer">
-  <div class="wrap footer-inner">
-    <div class="footer-col">
-      <span class="brand footer-brand">{{ brandHtml | safe }}</span>
-      <strong>{{ site.center }}</strong>
-      <span>운영 {{ site.name }}{% if site.ceo %} · 대표 공인노무사 {{ site.ceo }}{% endif %}</span>
-      {% if site.bizNo %}<span>사업자등록번호 {{ site.bizNo }}</span>{% endif %}
-      {% if site.email %}<span>이메일 <a href="mailto:{{ site.email }}">{{ site.email }}</a></span>{% endif %}
-      {% if site.hours %}<span>상담시간 {{ site.hours }}</span>{% endif %}
+  <div class="wrap footer-top">
+    <div class="footer-brand">
+      <img class="footer-logo" src="/assets/brand/namsan-logo-white.png" alt="노무법인 남산" width="1200" height="244" loading="lazy">
+      <p class="footer-center"><strong>{{ site.center }}</strong><span lang="en">{{ site.centerEn }}</span></p>
+      <p class="footer-desc">{{ site.description }}</p>
     </div>
-    {% for o in site.offices %}
-    <div class="footer-col">
-      <strong>{{ o.label }}</strong>
-      <span>{{ o.address }}</span>
-      <span>전화 <a href="tel:{{ o.phone.split('~')[0] }}">{{ o.phone }}</a>{% if o.fax %} · 팩스 {{ o.fax }}{% endif %}</span>
-    </div>
-    {% endfor %}
-    <div class="footer-col">
-      <a href="{{ site.mainSite }}">노무법인 남산 홈페이지</a>
-      <a href="{{ site.paySite }}">남산PAY 급여아웃소싱</a>
-      <a href="/privacy/">개인정보처리방침</a>
-    </div>
+    <nav class="footer-links" aria-label="주요 업무">
+      <p class="footer-h">주요 업무</p>
+      {% for h in home %}<a href="{{ h.url }}">{{ h.title }}</a>{% endfor %}
+    </nav>
+    <nav class="footer-links" aria-label="관련 사이트">
+      <p class="footer-h">노무법인 남산 전문 홈페이지</p>
+      <a href="{{ site.mainSite }}" rel="noopener">노무법인 남산 <small>namsanhr.com</small></a>
+      <a href="{{ site.paySite }}" rel="noopener">남산PAY 급여아웃소싱 <small>namsanpay.com</small></a>
+      <a href="{{ site.url }}/">남산 인사분쟁 해결센터 <small>namsancase.com</small></a>
+    </nav>
+  </div>
+  <div class="wrap footer-info">
+    <p>운영 {{ site.name }}{% if site.ceo %} · 대표 공인노무사 {{ site.ceo }}{% endif %}{% if site.bizNo %} · 사업자등록번호 {{ site.bizNo }}{% endif %}</p>
+    {% for o in site.offices %}<p>{{ o.label }} {{ o.address }} · 전화 <a href="tel:{{ o.phone.split('~')[0] }}">{{ o.phone }}</a>{% if o.fax %} · 팩스 {{ o.fax }}{% endif %}</p>{% endfor %}
+    <p>{% if site.email %}이메일 <a href="mailto:{{ site.email }}">{{ site.email }}</a> · {% endif %}상담시간 {{ site.hours }}</p>
+    <p class="footer-legal"><a href="/privacy/">개인정보처리방침</a><span>© {{ site.name }}</span></p>
   </div>
 </footer>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
@@ -83,8 +120,8 @@
 (() => {
   const btn = document.querySelector('.menu-btn'), nav = document.getElementById('site-nav');
   if (btn && nav) {
-    btn.addEventListener('click', () => { const open = nav.classList.toggle('open'); btn.setAttribute('aria-expanded', open); btn.setAttribute('aria-label', open ? '메뉴 닫기' : '메뉴 열기'); });
-    nav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { nav.classList.remove('open'); btn.setAttribute('aria-expanded', 'false'); }));
+    btn.addEventListener('click', () => { const open = nav.classList.toggle('open'); document.body.classList.toggle('nav-open', open); btn.setAttribute('aria-expanded', open); btn.setAttribute('aria-label', open ? '메뉴 닫기' : '메뉴 열기'); });
+    nav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { nav.classList.remove('open'); document.body.classList.remove('nav-open'); btn.setAttribute('aria-expanded', 'false'); }));
   }
 })();
 (() => {

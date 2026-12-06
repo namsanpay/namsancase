@@ -1,16 +1,16 @@
 ---
 layout: base.njk
-title: 기업 상담 및 사건 의뢰
-description: 남산 개별분쟁 해결센터 기업 상담 안내. 사건의 종류와 진행 단계에 따라 필요한 업무를 상담할 수 있습니다.
+title: 고객지원 · 기업 상담 및 사건 의뢰
+description: 남산 인사분쟁 해결센터 기업 상담 안내. 사건의 종류와 진행 단계에 따라 필요한 업무를 상담할 수 있습니다.
 permalink: /contact/
 ---
-<section class="wrap page-head">
-  <p class="eyebrow">상담</p>
+<div class="sub-hero"><section class="wrap page-head">
+  <p class="eyebrow">고객지원</p>
   <h1>기업 상담 및 사건 의뢰</h1>
   <p>사건의 종류와 진행 단계에 따라 필요한 업무를 상담할 수 있습니다.</p>
-</section>
+</section></div>
 
-<section class="wrap section-last">
+<section class="wrap section" id="consult">
   <div class="contact">
     <div class="contact-text">
       <h2>{{ site.center }}</h2>
@@ -32,4 +32,12 @@ permalink: /contact/
       </div>
     </div>
   </div>
+</section>
+
+<section class="wrap section section-last" id="location">
+  <p class="eyebrow">오시는 길</p>
+  <h2>사무소 안내</h2>
+  <ul class="offices">
+    {% for o in site.offices %}<li><strong>{{ o.label }}</strong><span>{{ o.address }}</span><span>전화 <a href="tel:{{ o.phone.split('~')[0] }}">{{ o.phone }}</a>{% if o.fax %} · 팩스 {{ o.fax }}{% endif %}</span></li>{% endfor %}
+  </ul>
 </section>

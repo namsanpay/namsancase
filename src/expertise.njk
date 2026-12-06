@@ -1,0 +1,48 @@
+---
+layout: base.njk
+title: 남산의 전문성
+description: 노무법인 남산이 운영하는 남산 인사분쟁 해결센터의 업무 원칙 — 객관적 조사, 조사와 자문의 구분, 이해충돌 점검, 비밀유지, 근거 원문 확인.
+permalink: /expertise/
+---
+<div class="sub-hero"><nav class="crumbs wrap" aria-label="위치"><a href="/">홈</a> › <span>남산의 전문성</span></nav>
+<section class="wrap page-head">
+  <p class="eyebrow">남산의 전문성</p>
+  <h1>남산의 전문성</h1>
+  <p>{{ site.center }}는 {{ site.name }}이 운영하는 기업 측 인사분쟁 전문 센터입니다.</p>
+</section></div>
+
+<section class="wrap section">
+  <p class="eyebrow">업무 원칙</p>
+  <h2>사건을 맡을 때 지키는 원칙</h2>
+  <ol class="principles">
+    <li><strong>결론을 정하지 않는 조사</strong><span>외부조사를 의뢰받는 경우 특정 결론을 전제로 하지 않고 사실과 자료에 기초하여 조사합니다.</span></li>
+    <li><strong>조사와 자문의 구분</strong><span>조사와 후속 자문 계약 범위는 구분하며 이해충돌을 점검합니다. 외부조사 수임과 징계 자문을 구분하고 이해충돌 여부를 확인합니다.</span></li>
+    <li><strong>보호조치와 비밀유지</strong><span>조사 중 보호조치와 비밀유지를 고려하며, 자료 수집 과정에서 개인정보와 적법한 접근 권한도 고려합니다.</span></li>
+    <li><strong>근거 원문 확인</strong><span>서비스 안내와 실무 Q&amp;A의 근거 조문·판례는 국가법령정보센터 원문으로 연결합니다.</span></li>
+  </ol>
+</section>
+
+<section class="wrap section">
+  <p class="eyebrow">운영 법인</p>
+  <h2>{{ site.name }}</h2>
+  <div class="org-box">
+    <dl>
+      <div><dt>운영</dt><dd>{{ site.name }}{% if site.ceo %} · 대표 공인노무사 {{ site.ceo }}{% endif %}</dd></div>
+      {% for o in site.offices %}<div><dt>{{ o.label }}</dt><dd>{{ o.address }}</dd></div>{% endfor %}
+      <div><dt>관련 사이트</dt><dd><a href="{{ site.mainSite }}" rel="noopener">노무법인 남산</a> · <a href="{{ site.paySite }}" rel="noopener">남산PAY 급여아웃소싱</a></dd></div>
+    </dl>
+    <p class="note">담당 공인노무사 소개는 확인을 거쳐 게시합니다.</p>
+  </div>
+</section>
+
+<section class="wrap section section-last">
+  <div class="consult-box">
+    <div>
+      <p class="consult-role">{{ site.center }}</p>
+      <p class="consult-name">기업 사건 상담 및 의뢰</p>
+      <p>사건의 종류와 진행 단계에 따라 필요한 업무를 상담할 수 있습니다.</p>
+      <p>전화 <a href="tel:{{ site.phone.split('~')[0] }}">{{ site.phone }}</a> · 이메일 <a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+    </div>
+    <a class="btn btn-gold" href="/contact/#consult">상담 신청</a>
+  </div>
+</section>
