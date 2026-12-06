@@ -289,7 +289,7 @@ export default [
   },
   {
     "id": "S09",
-    "author": "배민지",
+    "author": "조현주",
     "url": "/personnel/",
     "icon": "group",
     "title": "인력관리 및 조직 내 갈등 대응",
@@ -483,7 +483,7 @@ export default [
   },
   {
     "id": "S10",
-    "author": "정규형",
+    "author": "배민지",
     "url": "/labor-commission/",
     "icon": "court",
     "title": "노동위원회 사건 대리",
