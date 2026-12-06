@@ -72,7 +72,7 @@ export default [
     ],
     prepare: "신고서, 조직도, 당사자 관계, 취업규칙의 괴롭힘 조항, 기존 조사 여부와 경과, 회사가 보유한 자료의 종류(원본은 상담 후 안전한 방법으로 전달).",
     refs: ["LSA76", "MOEL_MANUAL", "MOEL_PR"],
-    related: ["S03", "S04", "S06"],
+    related: ["S03", "S04", "S09"],
   },
   {
     id: "S03",
