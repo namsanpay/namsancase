@@ -19,6 +19,7 @@ export default {
   P_2024DU32973: { label: "대법원 2024. 7. 25. 선고 2024두32973 판결", pub: "국가법령정보센터", url: "https://www.law.go.kr/LSW//precInfoP.do?precSeq=241221" },
   P_2024DA250873: { label: "대법원 2024. 9. 12. 선고 2024다250873 판결", pub: "대법원", url: "https://scourt.go.kr/supreme/news/NewsViewAction2.work?gubun=4&seqnum=10049" },
   P_2024DU40493: { label: "대법원 2024. 9. 13. 선고 2024두40493 판결", pub: "대법원", url: "https://scourt.go.kr/sjudge/1727095596283_214636.pdf" },
+  SCOURT_EN_BANC_2026: { label: "대법원 보도자료 — 부당해고구제재심판정취소 사건(2024두64888·2025두34603) 전원합의체 공개변론 진행 (2026. 11. 3.)", pub: "대법원", url: "https://www.scourt.go.kr/portal/news/NewsViewAction.work?gubun=6&seqnum=3071" },
   P_2024DU61155: { label: "대법원 2026. 8. 13. 선고 2024두61155 판결", pub: "국가법령정보센터", url: "https://www.law.go.kr/LSW/precInfoP.do?precSeq=624895" },
   P_94DA52928: { label: "대법원 1995. 10. 13. 선고 94다52928 판결", pub: "국가법령정보센터", url: "https://www.law.go.kr/LSW/precInfoP.do?evtNo=94%EB%8B%A452928" },
   P_95DA45934: { label: "대법원 1996. 12. 6. 선고 95다45934 판결", pub: "찾기쉬운 생활법령정보", url: "https://www.easylaw.go.kr/CSA/template/hwp/csm/514/3-1-3-3/parsed/content.view.html" },
