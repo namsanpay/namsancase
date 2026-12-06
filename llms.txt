@@ -12,7 +12,7 @@
 - [근로자성 및 특수고용직 분쟁](https://namsancase.com/employment-status/): 프리랜서·위탁계약자·특수형태근로종사자의 근로기준법상 근로자성, 노동조합법상 근로자성, 계약 종료 분쟁에 대한 기업 측 대응.
 - [노동위원회 사건 대리](https://namsancase.com/labor-commission/): 부당해고·부당징계·부당전보·대기발령, 근로자성 분쟁 등 기업 측 노동위원회 사건의 답변서 작성, 증거 구성, 심문회의 대리와 재심 대응.
 
-## 실무 Q&A
+## 실무 해설
 - [회사에 직장 내 괴롭힘 신고가 들어오면 무엇부터 해야 하나요?](https://namsancase.com/insights/harassment-report-first-response/)
 - [직장 내 괴롭힘 외부조사 기관은 어떻게 선정해야 하나요?](https://namsancase.com/insights/choosing-external-investigator/)
 - [임직원 비위행위에 대한 징계조사를 외부에 맡길 수 있나요?](https://namsancase.com/insights/external-disciplinary-investigation/)
@@ -21,9 +21,10 @@
 
 ## 안내 페이지
 - [외부조사 안내](https://namsancase.com/investigation/)
-- [사례·자료실](https://namsancase.com/cases/)
-- [남산의 전문성](https://namsancase.com/expertise/)
-- [고객지원·상담](https://namsancase.com/contact/)
+- [사례·해설](https://namsancase.com/cases/)
+- [구성원](https://namsancase.com/team/)
+- [남산 소개](https://namsancase.com/expertise/)
+- [상담 신청](https://namsancase.com/contact/)
 
 ## 연락처
 - 전화: 02-585-7747~8 / 이메일: namsan@namsanhr.com
