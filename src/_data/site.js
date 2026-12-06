@@ -43,5 +43,6 @@ export default {
   privacyRetention: "",
   naverVerification: "",
   googleVerification: "",
+  bingVerification: "7EBB47AF8C942B10F1826FFCE3DFAB1E",
   ga4Id: "",
 };
