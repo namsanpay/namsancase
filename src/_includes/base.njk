@@ -80,7 +80,9 @@
       <span class="brand footer-brand"><img class="brand-mark" src="/assets/brand/namsan-mark.svg" alt="" width="44" height="42"><img class="brand-wm" src="/assets/brand/namsan-wordmark.svg" alt="" width="132" height="28"><span class="brand-div" aria-hidden="true"></span><span class="brand-pay2"><strong>남산 인사분쟁 해결센터</strong><em>징계·괴롭힘·노동위원회 대응</em></span></span>
       <strong>{{ site.name }}</strong>
       {% if site.ceo %}<span>대표 공인노무사 {{ site.ceo }}</span>{% endif %}
+      {% if site.hotline %}<span>휴대폰 <a href="tel:{{ site.hotline }}">{{ site.hotline }}</a></span>{% endif %}
       {% if site.email %}<span>이메일 <a href="mailto:{{ site.email }}">{{ site.email }}</a></span>{% endif %}
+      {% if site.kakao %}<span>카카오톡 <a href="{{ site.kakao }}" target="_blank" rel="noopener">카카오톡 상담</a></span>{% endif %}
       {% if site.hours %}<span>상담시간 {{ site.hours }}</span>{% endif %}
     </div>
     {% for o in site.offices %}
