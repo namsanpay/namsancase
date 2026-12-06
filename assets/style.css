@@ -450,3 +450,34 @@ body.home .site-header{position:absolute;left:0;right:0;top:0;z-index:30;backgro
 @media (max-width:360px){.brand-pay2 strong{font-size:15.5px}.brand-pay2 em{font-size:10px}}
 @media (max-width:1100px){.menu-btn{flex:0 0 44px}.brand{min-width:0;flex:1 1 auto}}
 @media (max-width:460px){.brand-wm{display:none}.brand-pay2 strong{font-size:17px}.brand-pay2 em{font-size:11px}}
+
+/* 2026-12-06 v2.1 — 서비스 상세 원고 구조(핵심 요약·질문형 소제목·FAQ) */
+.lead-box{max-width:860px;background:var(--blue-tint);border-left:4px solid var(--blue);border-radius:0 12px 12px 0;padding:20px 24px;margin:0 0 36px}
+.lead-box p{margin:0;font-size:17px;line-height:1.85;color:var(--ink-2)}
+.lead-box .refs-h{margin-bottom:6px !important}
+.svc-sec{max-width:860px;margin:0 0 36px}
+.svc-sec h2{margin:0 0 14px;font-size:23px;line-height:1.45;color:var(--ink)}
+.svc-sec p{margin:0 0 14px;font-size:17px;line-height:1.85;color:var(--ink-2)}
+.svc-sec ul,.svc-sec ol{margin:0 0 14px;padding-left:22px;font-size:16.5px;line-height:1.8;color:var(--ink-2)}
+.svc-sec li{margin:0 0 6px}
+.flow{margin:0;border-top:1px solid var(--line)}
+.flow>div{display:grid;grid-template-columns:170px 1fr;gap:8px 24px;padding:18px 0;border-bottom:1px solid var(--line)}
+.flow dt{font-weight:700;color:var(--blue);font-size:16.5px}
+.flow dd{margin:0;font-size:16.5px;line-height:1.8;color:var(--ink-2)}
+.faq details{border:1px solid var(--line);border-radius:12px;background:#fff;margin:0 0 10px}
+.faq summary{cursor:pointer;padding:16px 20px;font-weight:700;font-size:16.5px;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::before{content:"Q. ";color:var(--blue)}
+.faq details p{margin:0;padding:0 20px 18px;font-size:16px;line-height:1.8}
+.rel-svc ul{display:flex;flex-wrap:wrap;gap:8px 16px;list-style:none;padding:0}
+.rel-svc li{margin:0}
+.svc-grid-2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.hub-note{margin-top:24px}
+@media (max-width:760px){
+  .lead-box{padding:16px 18px;margin-bottom:28px}
+  .lead-box p,.svc-sec p{font-size:16px}
+  .svc-sec h2{font-size:20px}
+  .svc-sec ul,.svc-sec ol,.flow dd{font-size:15.5px}
+  .flow>div{grid-template-columns:1fr;gap:4px}
+  .svc-grid-2{grid-template-columns:1fr}
+}
