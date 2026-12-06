@@ -499,3 +499,12 @@ body.home .site-header{position:absolute;left:0;right:0;top:0;z-index:30;backgro
   .step-table td::before{content:attr(data-l) " · ";color:var(--muted);font-size:13.5px}
   .step-table tbody th{white-space:normal}
 }
+.team-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px;max-width:1000px}
+.team-grid li{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px 22px 20px;display:flex;flex-direction:column;gap:4px;scroll-margin-top:100px}
+.team-grid strong{font-size:20px;color:var(--ink)}
+.team-grid .t{font-size:14.5px;color:var(--muted)}
+.team-grid .a{margin-top:8px;font-size:15.5px;color:var(--blue);font-weight:600;text-decoration:none}
+.team-grid .a:hover{text-decoration:underline}
+.team-contact{margin-top:32px;max-width:860px}
+.team-contact p{margin:0 0 8px;font-size:16.5px;color:var(--ink-2)}
+.byline a{color:inherit}

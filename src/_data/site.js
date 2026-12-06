@@ -6,15 +6,17 @@ export default {
   centerEn: "NAMSAN DISPUTE RESOLUTION CENTER",
   url: "https://namsancase.com",
   updated: "2026. 12. 6.",
-  staff: {
-    "정규형": { title: "대표노무사", mobile: "010-9889-0379", email: "kh.jung@namsanhr.com" },
-    "임동환": { title: "공인노무사", mobile: "010-9711-8819", email: "dh.lim@namsanhr.com" },
-    "서동운": { title: "공인노무사", mobile: "010-2817-1987", email: "dw.seo@namsanhr.com" },
-    "김민주": { title: "공인노무사", mobile: "010-8423-2274", email: "mj.kim@namsanhr.com" },
-    "배민지": { title: "공인노무사", mobile: "010-8423-2275", email: "mj.bae@namsanhr.com" },
-    "박주희": { title: "공인노무사", mobile: "010-8423-2272", email: "jh.park@namsanhr.com" },
-    "조현주": { title: "공인노무사", mobile: "010-8423-5272", email: "hj.cho@namsanhr.com" },
-  },
+  hotline: "", // 대표노무사 직통(듀얼번호) — 번호 받으면 기재. 비어 있으면 화면에 나오지 않음
+  team: [
+    { name: "정규형", title: "대표노무사", area: "노동위원회 사건, 집단적 노사관계", url: "/labor-commission/" },
+    { name: "임동환", title: "부대표 · 공인노무사", area: "직장 내 괴롭힘 외부조사", url: "/investigation/harassment/" },
+    { name: "서동운", title: "부대표 · 공인노무사", area: "임직원 비위 및 외부 징계조사", url: "/investigation/disciplinary/" },
+    { name: "김민주", title: "공인노무사", area: "징계·해고 및 인사위원회 자문", url: "/dismissal/disciplinary/" },
+    { name: "배민지", title: "공인노무사", area: "노동위원회 사건 대리", url: "/labor-commission/" },
+    { name: "박주희", title: "공인노무사", area: "근로자성 및 특수고용직 분쟁", url: "/employment-status/" },
+    { name: "조현주", title: "공인노무사", area: "인력관리 및 조직 내 갈등 대응", url: "/personnel/" },
+  ],
+
   updatedISO: "2026-12-06",
   title: "남산 인사분쟁 해결센터 | 노무법인 남산",
   tagline: "기업의 인사분쟁, 조사부터 해결까지.",
