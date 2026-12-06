@@ -66,6 +66,7 @@
 <main id="content">
 {{ content | safe }}
 </main>
+{% if site.kakao %}<a class="kakao-float" href="{{ site.kakao }}" target="_blank" rel="noopener" aria-label="카카오톡 상담"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path fill="currentColor" d="M12 3C6.48 3 2 6.58 2 11c0 2.86 1.88 5.37 4.7 6.78l-.95 3.48c-.08.3.26.54.52.37l4.13-2.73c.53.06 1.06.1 1.6.1 5.52 0 10-3.58 10-8S17.52 3 12 3z"/></svg><span>카카오톡 상담</span></a>{% endif %}
 <footer class="site-footer">
   <div class="wrap footer-network">
     <img class="footer-firm-logo" src="/assets/brand/namsan-logo-white.png" alt="노무법인 남산" width="1200" height="244" loading="lazy">
