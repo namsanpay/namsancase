@@ -8,32 +8,60 @@ permalink: /cases/
 <section class="wrap page-head">
   <p class="eyebrow">사례·해설</p>
   <h1>사례·해설</h1>
-  <p>업무 수행사례와 기업 인사노무 실무 해설을 모았습니다.</p>
+  <p>노무법인 남산이 수행한 기업 측 사건과 판례·실무 해설을 업무 분야별로 모았습니다.</p>
 </section></div>
 
-<section class="wrap section" id="cases">
-  <p class="eyebrow">업무 수행사례</p>
-  <h2>수행사례</h2>
-  <div class="cases-note">
-    <p>수행사례는 고객사가 특정되지 않도록 익명화하고, 실제 사건 자료와 대조해 공개 가능 여부를 확인한 뒤 순차적으로 게시합니다. 확인되지 않은 결과·인원·기간은 싣지 않습니다.</p>
+<section class="wrap section" id="board">
+  <div class="board-filter" role="group" aria-label="글 종류">
+    <button type="button" class="chip on" data-f="all">전체</button>
+    <button type="button" class="chip" data-f="수행사례">수행사례</button>
+    <button type="button" class="chip" data-f="판례 해설">판례 해설</button>
+    <button type="button" class="chip" data-f="실무 해설">실무 해설</button>
+    <select class="area-sel" aria-label="업무 분야">
+      <option value="all">업무 분야 전체</option>
+      {% for sv in svc %}<option value="{{ sv.id }}">{{ sv.title }}</option>{% endfor %}
+    </select>
   </div>
-  <ul class="case-areas">
-    {% for h in home %}<li><a href="{{ h.url }}">{% set ic = h.icon %}{% include "icon.njk" %}<strong>{{ h.title }}</strong><span>{{ h.lines[0] }} {{ h.lines[1] }}</span></a></li>
+  <ul class="board">
+    {% for c in cases %}
+    <li class="card" id="{{ c.id }}" data-type="{{ c.type }}" data-area="{{ c.area | join(' ') }}">
+      <p class="meta"><span class="tag">{{ c.type }}</span><span>{{ c.forum }}</span></p>
+      <h2>{{ c.title }}</h2>
+      <p>{{ c.summary }}</p>
+      <p class="point"><strong>실무 포인트</strong> {{ c.point }}</p>
+      <p class="links">{% for id in c.area %}{% set r = svc | byId(id) %}<a href="{{ r.url }}">{{ r.short }}</a>{% endfor %}<a class="src" href="{{ c.src }}" target="_blank" rel="noopener">전문 보기 · 노무법인 남산 →</a></p>
+    </li>
+    {% endfor %}
+    {% for p in collections.posts %}
+    <li class="card" data-type="실무 해설" data-area="{{ p.data.services | join(' ') }}">
+      <p class="meta"><span class="tag">실무 해설</span><span>{{ p.data.category }}</span></p>
+      <h2><a href="{{ p.url }}">{{ p.data.title }}</a></h2>
+      {% if p.data.description %}<p>{{ p.data.description }}</p>{% endif %}
+      <p class="links"><a class="src" href="{{ p.url }}">해설 읽기 →</a></p>
+    </li>
     {% endfor %}
   </ul>
+  <p class="note">수행사례는 고객사가 특정되지 않도록 익명 처리한 노무법인 남산의 실제 사건입니다. 결과는 개별 사건의 사실관계에 따른 것으로, 같은 결론을 보장하지 않습니다.</p>
 </section>
-
-<section class="wrap section" id="library">
-  <div class="section-head">
-    <div><p class="eyebrow">실무 해설</p><h2>기업 인사노무 실무 해설</h2></div>
-    <a class="more" href="/insights/">분류별로 보기 →</a>
-  </div>
-  <ul class="post-list">
-    {% for p in collections.posts %}<li><a href="{{ p.url }}"><span class="cat">{{ p.data.category }}</span><span class="post-title">{{ p.data.title }}</span></a></li>
-    {% endfor %}
-  </ul>
-</section>
+<script>
+(function(){var t='all',a='all',cards=[].slice.call(document.querySelectorAll('.board .card'));
+function f(){cards.forEach(function(c){var ok=(t==='all'||c.dataset.type===t)&&(a==='all'||(' '+c.dataset.area+' ').indexOf(' '+a+' ')>-1);c.hidden=!ok;});}
+[].forEach.call(document.querySelectorAll('.board-filter .chip'),function(b){b.addEventListener('click',function(){t=b.dataset.f;[].forEach.call(document.querySelectorAll('.board-filter .chip'),function(x){x.classList.toggle('on',x===b)});f();});});
+document.querySelector('.area-sel').addEventListener('change',function(e){a=e.target.value;f();});
+var q=new URLSearchParams(location.search).get('area');if(q){a=q;document.querySelector('.area-sel').value=q;f();}})();
+</script>
 
 <section class="wrap section section-last">
     {% set consultRole = "" %}{% include "consult.njk" %}
 </section>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": "남산 인사분쟁 해결센터 수행사례·판례 해설",
+  "itemListElement": [{% for c in cases %}
+    { "@type": "ListItem", "position": {{ loop.index }}, "item": { "@type": "Article", "headline": {{ c.title | dump | safe }}, "description": {{ c.summary | dump | safe }}, "url": "{{ site.url }}/cases/#{{ c.id }}", "isBasedOn": "{{ c.src }}", "publisher": { "@id": "{{ site.url }}/#org" } } }{% if not loop.last %},{% endif %}{% endfor %}
+  ]
+}
+</script>

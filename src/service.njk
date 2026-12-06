@@ -62,7 +62,16 @@ eleventyComputed:
   </div>
   {% endif %}
 
-{% set related = [] %}
+{% set rc = [] %}{% for c in cases %}{% if s.id in c.area %}{% set rc = (rc.push(c), rc) %}{% endif %}{% endfor %}
+  {% if rc.length %}
+  <div class="svc-sec svc-cases">
+    <h2>관련 수행사례·판례</h2>
+    <ul>{% for c in rc %}<li><a href="/cases/#{{ c.id }}"><span class="tag">{{ c.type }}</span><strong>{{ c.title }}</strong><span class="f">{{ c.forum }}</span></a></li>{% endfor %}</ul>
+    <p class="more-l"><a href="/cases/?area={{ s.id }}">이 분야 사례·해설 모두 보기 →</a></p>
+  </div>
+  {% endif %}
+
+  {% set related = [] %}
   {% for p in collections.posts %}{% if s.id in p.data.services %}{% set related = (related.push(p), related) %}{% endif %}{% endfor %}
   {% if related.length %}
   <div class="svc-rel">
