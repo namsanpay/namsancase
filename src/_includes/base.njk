@@ -46,26 +46,15 @@
     <div class="util"><a href="{{ site.mainSite }}" rel="noopener">노무법인 남산</a><a href="{{ site.paySite }}" rel="noopener">남산PAY</a></div>
     <nav aria-label="주요 메뉴" class="nav" id="site-nav">
       <div class="dd">
-        <a class="nav-a dd-t" href="/#about">서비스 소개 {{ chev | safe }}</a>
+        <a class="nav-a dd-t" href="/#services"{% if page.url.startsWith('/investigation/') or page.url.startsWith('/dismissal/') or page.url in ['/employment-status/', '/personnel/', '/labor-commission/'] %} aria-current="page"{% endif %}>업무 분야 {{ chev | safe }}</a>
         <div class="dd-menu">
-          <a href="/#about">센터 소개</a>
-          <a href="/#services">업무 분야</a>
-          <a href="/#situations">상황별 안내</a>
-          <a href="/#process">사건 처리 흐름</a>
-          <a href="/#principles">업무 수행 원칙</a>
-        </div>
-      </div>
-      <div class="dd">
-        <a class="nav-a dd-t" href="/#services"{% if page.url.startsWith('/investigation/') or page.url.startsWith('/dismissal/') or page.url in ['/employment-status/', '/personnel/', '/labor-commission/'] %} aria-current="page"{% endif %}>주요 업무 {{ chev | safe }}</a>
-        <div class="dd-menu">
-          <a href="/investigation/">외부조사 안내</a>
           {% for h in home %}<a href="{{ h.url }}">{{ h.title }}</a>{% endfor %}
         </div>
       </div>
-      <a class="nav-a" href="/cases/"{% if page.url == '/cases/' or page.url.startsWith('/insights/') %} aria-current="page"{% endif %}>사례·자료실</a>
-      <a class="nav-a" href="/expertise/"{% if page.url == '/expertise/' %} aria-current="page"{% endif %}>남산의 전문성</a>
-      <a class="nav-a" href="/contact/"{% if page.url == '/contact/' %} aria-current="page"{% endif %}>고객지원</a>
-      <a class="btn btn-sm nav-cta" href="/contact/#consult">상담 신청</a>
+      <a class="nav-a" href="/cases/"{% if page.url == '/cases/' or page.url.startsWith('/insights/') %} aria-current="page"{% endif %}>사례·해설</a>
+      <a class="nav-a" href="/team/"{% if page.url == '/team/' %} aria-current="page"{% endif %}>구성원</a>
+      <a class="nav-a" href="/expertise/"{% if page.url == '/expertise/' %} aria-current="page"{% endif %}>남산 소개</a>
+      <a class="btn btn-sm nav-cta" href="/contact/"{% if page.url == '/contact/' %} aria-current="page"{% endif %}>상담 신청</a>
       <div class="nav-sites">
         <a href="{{ site.mainSite }}" rel="noopener">노무법인 남산</a>
         <a href="{{ site.paySite }}" rel="noopener">남산PAY 급여아웃소싱</a>

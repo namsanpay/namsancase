@@ -11,14 +11,15 @@ eleventyExcludeFromCollections: true
 ## 기업 인사분쟁 업무 분야
 {% for s in svc %}- [{{ s.title }}]({{ site.url }}{{ s.url }}): {{ s.desc }}
 {% endfor %}
-## 실무 Q&A
+## 실무 해설
 {% for p in collections.posts %}- [{{ p.data.title }}]({{ site.url }}{{ p.url }})
 {% endfor %}
 ## 안내 페이지
 - [외부조사 안내]({{ site.url }}/investigation/)
-- [사례·자료실]({{ site.url }}/cases/)
-- [남산의 전문성]({{ site.url }}/expertise/)
-- [고객지원·상담]({{ site.url }}/contact/)
+- [사례·해설]({{ site.url }}/cases/)
+- [구성원]({{ site.url }}/team/)
+- [남산 소개]({{ site.url }}/expertise/)
+- [상담 신청]({{ site.url }}/contact/)
 
 ## 연락처
 - 전화: {{ site.phone }} / 이메일: {{ site.email }}
