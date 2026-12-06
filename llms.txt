@@ -1,10 +1,18 @@
-# 남산 개별분쟁 해결센터 (NAMSAN CASE) — 노무법인 남산
+# 남산 인사분쟁 해결센터 — 노무법인 남산
 
 > 기업의 인사분쟁, 조사부터 해결까지. 직장 내 괴롭힘·성희롱 외부조사, 징계·해고, 저성과자 관리, 근로자성 분쟁, 인력 구조조정 및 노동위원회 대응.
 
-남산 개별분쟁 해결센터는 노무법인 남산이 운영하는 기업 측 개별 노동분쟁 서비스입니다. 고객은 기업 대표, HR·인사팀, 감사·준법 담당자입니다.
+남산 인사분쟁 해결센터는 노무법인 남산이 운영하는 기업 측 개별 노동분쟁 서비스입니다. 고객은 기업 대표, HR·인사팀, 감사·준법 담당자입니다.
 
-## 서비스
+## 주요 업무
+- [직장 내 괴롭힘·성희롱 외부조사](https://namsancase.com/investigation/): 신고 접수부터 조사, 결과 보고까지 공정한 외부조사
+- [임직원 비위·징계조사](https://namsancase.com/investigation/disciplinary/): 비위사실 조사, 사실관계 확인, 징계 절차 지원
+- [저성과자 관리 및 해고](https://namsancase.com/dismissal/performance/): 성과관리, 개선프로그램, 징계·해고 절차 자문
+- [근로자성 분쟁](https://namsancase.com/employment-status/): 특수형태근로종사자· 프리랜서 등의 근로자성 판단
+- [인력 구조조정](https://namsancase.com/restructuring/): 조직개편, 희망퇴직, 정리해고 등 자문 및 지원
+- [노동위원회 대응](https://namsancase.com/labor-commission/): 부당해고·부당징계 등 기업 측 대리 및 자문
+
+## 세부 서비스
 - [직장 내 괴롭힘 외부조사](https://namsancase.com/investigation/harassment/): 기업의 괴롭힘 신고 접수부터 외부 객관조사, 조사보고서 및 후속조치 검토를 지원합니다.
 - [직장 내 성희롱 외부조사](https://namsancase.com/investigation/sexual-harassment/): 직장 내 성희롱 신고에 대한 외부 사실조사와 조사 절차 및 후속 인사조치 자문.
 - [임직원 비위 및 외부 징계조사](https://namsancase.com/investigation/disciplinary/): 횡령·업무상 비위·규정 위반 등의 사실관계와 징계 관련 쟁점을 조사합니다.
@@ -29,9 +37,15 @@
 - [노동조합이 있는 회사의 인력 구조조정은 무엇을 확인해야 하나요?](https://namsancase.com/insights/unionized-company-restructuring/)
 - [회사가 노동위원회 부당해고 구제신청서를 받으면 어떻게 대응해야 하나요?](https://namsancase.com/insights/employer-unfair-dismissal-response/)
 
+## 안내 페이지
+- [사례·자료실](https://namsancase.com/cases/)
+- [남산의 전문성](https://namsancase.com/expertise/)
+- [고객지원·상담](https://namsancase.com/contact/)
+
 ## 연락처
 - 전화: 02-585-7747~8 / 이메일: namsan@namsanhr.com
 - 서울 본사: 서울특별시 중구 삼일대로 363 장교빌딩 2601호, 2602호 (서울지방고용노동청 26층)
 - 당진 지사: 충남 당진시 무수동로 20 홍헌빌딩 3층
 - 노무법인 남산: https://www.namsanhr.com
 - 남산PAY 급여아웃소싱: https://namsanpay.com
+- 남산 인사분쟁 해결센터: https://namsancase.com

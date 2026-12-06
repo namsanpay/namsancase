@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://namsancase.com/</loc></url>
+  <url><loc>https://namsancase.com/investigation/</loc></url>
   <url><loc>https://namsancase.com/investigation/harassment/</loc></url>
   <url><loc>https://namsancase.com/investigation/sexual-harassment/</loc></url>
   <url><loc>https://namsancase.com/investigation/disciplinary/</loc></url>
@@ -12,6 +13,8 @@
   <url><loc>https://namsancase.com/personnel/</loc></url>
   <url><loc>https://namsancase.com/labor-commission/</loc></url>
   <url><loc>https://namsancase.com/prevention/</loc></url>
+  <url><loc>https://namsancase.com/cases/</loc></url>
+  <url><loc>https://namsancase.com/expertise/</loc></url>
   <url><loc>https://namsancase.com/insights/</loc></url>
   <url><loc>https://namsancase.com/contact/</loc></url>
   <url><loc>https://namsancase.com/insights/harassment-report-first-response/</loc><lastmod>2026-12-06T01:59:00.000Z</lastmod></url>
