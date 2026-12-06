@@ -483,7 +483,7 @@ export default [
   },
   {
     "id": "S10",
-    "author": "한동욱",
+    "author": "정규형",
     "url": "/labor-commission/",
     "icon": "court",
     "title": "노동위원회 사건 대리",
