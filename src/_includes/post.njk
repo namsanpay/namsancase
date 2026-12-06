@@ -20,13 +20,7 @@ layout: base.njk
   </div>
   {% endif %}
 
-  <aside class="cta">
-    <div>
-      <strong>기업 사건 상담 및 의뢰</strong>
-      <span>사건의 종류와 진행 단계에 따라 필요한 업무를 상담할 수 있습니다.</span>
-    </div>
-    <a class="btn btn-light" href="/contact/">상담 신청</a>
-  </aside>
+  {% set consultRole = "" %}{% include "consult.njk" %}
 
   {% if pn.older or pn.newer %}
   <nav class="prev-next" aria-label="이전·다음 글">
