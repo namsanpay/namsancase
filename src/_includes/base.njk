@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#0c2d57">
+<meta name="theme-color" content="#0A5BD3">
 {% set pageTitle = (title + " | " + site.center) if title else site.title %}
 {% set pageDesc = description or site.description %}
 <title>{{ pageTitle }}</title>
@@ -26,7 +26,6 @@
 <link rel="icon" href="/assets/brand/mark.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
-{% if page.url == "/" %}<link rel="preload" as="image" href="/assets/img/namsan-hero.webp" imagesrcset="/assets/img/namsan-hero-m.webp 960w, /assets/img/namsan-hero.webp 1984w" imagesizes="(max-width: 900px) 100vw, 64vw" type="image/webp">{% endif %}
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="/assets/style.css?v={{ buildVer }}">
 <script type="application/ld+json">{{ schema.org | dump | safe }}</script>
@@ -48,7 +47,7 @@
   </div>
   <div class="wrap header-inner">
     <a class="brand" href="/" aria-label="{{ site.center }} 홈 ({{ site.name }})">
-      <img class="brand-logo" src="/assets/brand/namsan-logo-white.png" alt="노무법인 남산" width="1200" height="244">
+      <img class="brand-logo" src="/assets/brand/namsan-logo-color.png" alt="노무법인 남산" width="1200" height="282">
       <span class="brand-div" aria-hidden="true"></span>
       <span class="brand-center"><strong><span class="bc-w">남산</span> 인사분쟁 해결센터</strong><span class="bc-en" lang="en">{{ site.centerEn }}</span></span>
     </a>
@@ -79,7 +78,7 @@
       <a class="nav-a" href="/cases/"{% if page.url == '/cases/' or page.url.startsWith('/insights/') %} aria-current="page"{% endif %}>사례·자료실</a>
       <a class="nav-a" href="/expertise/"{% if page.url == '/expertise/' %} aria-current="page"{% endif %}>남산의 전문성</a>
       <a class="nav-a" href="/contact/"{% if page.url == '/contact/' %} aria-current="page"{% endif %}>고객지원</a>
-      <a class="btn btn-gold nav-cta" href="/contact/#consult">상담 신청</a>
+      <a class="btn btn-primary nav-cta" href="/contact/#consult">상담 신청</a>
       <div class="nav-sites">
         <a href="{{ site.mainSite }}" rel="noopener">노무법인 남산</a>
         <a href="{{ site.paySite }}" rel="noopener">남산PAY 급여아웃소싱</a>
@@ -93,7 +92,7 @@
 <footer class="site-footer">
   <div class="wrap footer-top">
     <div class="footer-brand">
-      <img class="footer-logo" src="/assets/brand/namsan-logo-white.png" alt="노무법인 남산" width="1200" height="244" loading="lazy">
+      <img class="footer-logo" src="/assets/brand/namsan-logo-color.png" alt="노무법인 남산" width="1200" height="282" loading="lazy">
       <p class="footer-center"><strong>{{ site.center }}</strong><span lang="en">{{ site.centerEn }}</span></p>
       <p class="footer-desc">{{ site.description }}</p>
     </div>
