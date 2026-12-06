@@ -9,23 +9,27 @@ layout: base.njk
   { id: "commission", label: "노동위원회·예방", h: "노동위원회 사건과 분쟁 예방" }
 ] %}
 <section class="hero" aria-labelledby="hero-title">
-  <div class="hero-main">
-  <div class="wrap hero-inner">
-    <p class="hero-kicker">{{ site.center }} · 노무법인 남산</p>
-    <h1 class="hero-title" id="hero-title"><span class="sr-only">{{ site.center }} — </span>기업의 인사분쟁,<br>조사부터 해결까지.</h1>
-    <p class="hero-lead">직장 내 괴롭힘·성희롱 조사, 징계·해고, 저성과자 관리,<br class="br-d"> 근로자성 분쟁, 인력 구조조정 및 노동위원회 대응까지<br class="br-d"> 기업의 인사분쟁을 신속하고 정확하게 해결합니다.</p>
-    <div class="hero-cta">
-      <a class="btn btn-light btn-lg" href="/contact/#consult">상담 신청 {{ arr | safe }}</a>
-      <a class="btn btn-line btn-lg" href="/#services">서비스 안내 {{ arr | safe }}</a>
+  <picture>
+    <source type="image/webp" srcset="/assets/brand/hero-namsan.webp">
+    <img class="hero-bg" src="/assets/brand/hero-namsan.jpg" alt="한옥 기와지붕 너머로 보이는 남산과 N서울타워" width="1664" height="1106" fetchpriority="high" decoding="async">
+  </picture>
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="hero-kicker">{{ site.center }} · 노무법인 남산</p>
+      <h1 class="hero-title" id="hero-title"><span class="sr-only">{{ site.center }} — </span>기업의 인사분쟁,<br><span class="gold">조사부터 해결까지.</span></h1>
+      <p class="hero-lead">직장 내 괴롭힘·성희롱 조사, 징계·해고, 저성과자 관리, 근로자성 분쟁, 인력 구조조정 및 노동위원회 대응까지 기업의 인사분쟁을 신속하고 정확하게 해결합니다.</p>
+      <div class="hero-cta">
+        <a class="btn btn-light" href="/contact/#consult">상담 신청</a>
+        <a class="btn btn-outline" href="/#services">서비스 안내</a>
+      </div>
     </div>
   </div>
-  </div>
-  <div class="hero-areas">
-    <h2 class="sr-only">주요 업무</h2>
-    <ul class="wrap areas">
-      {% for h in home %}<li><a href="{{ h.url }}">{% set ic = h.icon %}{% include "icon.njk" %}<strong>{{ h.title }}</strong><span>{{ h.lines[0] }}<br>{{ h.lines[1] }}</span></a></li>
-      {% endfor %}
-    </ul>
+</section>
+
+<section class="quick" aria-label="주요 업무 바로가기">
+  <div class="wrap quick-grid">
+    {% for h in home %}<a class="quick-card" href="{{ h.url }}">{% set ic = h.icon %}{% include "icon.njk" %}<strong>{{ h.title }}</strong><span>{{ h.lines[0] }} {{ h.lines[1] }}</span></a>
+    {% endfor %}
   </div>
 </section>
 
