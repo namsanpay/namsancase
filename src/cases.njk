@@ -17,6 +17,8 @@ permalink: /cases/
     <button type="button" class="chip" data-f="수행사례">수행사례</button>
     <button type="button" class="chip" data-f="판례 해설">판례 해설</button>
     <button type="button" class="chip" data-f="실무 해설">실무 해설</button>
+    {% set hasQ = false %}{% for c in cases %}{% if c.type == "인사노무 Q&A" %}{% set hasQ = true %}{% endif %}{% endfor %}
+    {% if hasQ %}<button type="button" class="chip" data-f="인사노무 Q&A">인사노무 Q&A</button>{% endif %}
     <select class="area-sel" aria-label="업무 분야">
       <option value="all">업무 분야 전체</option>
       {% for sv in svc %}<option value="{{ sv.id }}">{{ sv.title }}</option>{% endfor %}

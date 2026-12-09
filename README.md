@@ -22,3 +22,11 @@
 - 제외: 성희롱 외부조사, 저성과자·PIP, 구조조정 — 페이지 미생성(404), 관련 Q&A 5편 draft + permalink false
 - 통합: /dismissal/termination/ → /dismissal/disciplinary/, /prevention/ → /personnel/ (src/_data/moved.js, meta refresh + canonical + noindex)
 - 배포: 대표 승인 후 이 브랜치를 source에 병합하고 _site를 main에 올림
+
+## 2026-12-09 인사노무 Q&A 100선 요약 카드 (대표 승인: 견본 형식)
+- 원고: 공용드라이브 원고자료 '노무법인남산자문100선_통합본_검토반영.docx' (Drive ID 15tmP1Gj2MooTJjkzFg5sgCXD190zEINx)
+- 본사(namsanhr.com)에 그록봇이 매일 오전 10시 전후 5편씩 게시 → 게시된 글만 요약 카드로 src/_data/cases.js 끝에 추가
+- 카드: id "q{번호}", type "인사노무 Q&A", forum = 장 이름(예: "연차휴가"), title = 원고 질문 문장(★ 제외), summary 2~3문장, point 1~2문장, src = 본사 원문 주소
+- area: 73~82 ["S04"], 83~90 ["S04","S10"], 91~95 ["S09"], 그 외 []
+- 요약은 원고 핵심 답변·체크포인트를 바탕으로 새로 씀(원문 복사 금지). 본사에 원문이 없는 카드는 올리지 않음
+- '인사노무 Q&A' 필터 버튼은 해당 카드가 1건 이상 있을 때만 표시(src/cases.njk)
