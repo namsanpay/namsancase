@@ -5,7 +5,7 @@ export default {
   center: "남산 인사분쟁 해결센터",
   centerEn: "NAMSAN DISPUTE RESOLUTION CENTER",
   url: "https://namsancase.com",
-  updated: "2026. 12. 6.",
+  updated: "2026. 12. 15.",
   hotline: "010-7561-3800", // 법인 상담 휴대폰(듀얼번호)
   kakao: "https://pf.kakao.com/_jYxhxmX", // 카카오톡 채널 (비즈니스 심사 중, 2026.12.6)
   team: [
@@ -18,7 +18,7 @@ export default {
     { name: "조현주", title: "공인노무사", area: "인력관리 및 조직 내 갈등 대응", url: "/personnel/" },
   ],
 
-  updatedISO: "2026-12-06",
+  updatedISO: "2026-12-15",
   title: "남산 인사분쟁 해결센터 | 노무법인 남산",
   tagline: "기업의 인사분쟁, 조사부터 해결까지.",
   description: "직장 내 괴롭힘 외부조사, 임직원 비위·징계조사, 징계·해고 자문, 인력관리 및 조직 내 갈등 대응, 근로자성 분쟁, 노동위원회 사건 대리.",
