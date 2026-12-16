@@ -518,7 +518,7 @@ body.home .site-header{position:absolute;left:0;right:0;top:0;z-index:30;backgro
 @media (max-width:720px){.kakao-float{right:14px;bottom:14px;padding:12px}.kakao-float span{display:none}}
 article .consult-box{margin:36px 0 32px}
 .consult-box a[href^="tel:"],.consult-box a[href^="mailto:"]{white-space:nowrap}
-/* 사례·해설 통합 게시판 */
+/* 수행사례·해설 게시판 */
 .board-filter{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 20px}
 .chip{border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;padding:8px 16px;font:inherit;font-size:15px;cursor:pointer}
 .chip.on{background:var(--navy);border-color:var(--navy);color:#fff}

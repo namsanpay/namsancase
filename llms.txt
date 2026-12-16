@@ -21,7 +21,8 @@
 
 ## 안내 페이지
 - [외부조사 안내](https://namsancase.com/investigation/)
-- [사례·해설](https://namsancase.com/cases/)
+- [수행사례](https://namsancase.com/cases/)
+- [판례·실무 해설](https://namsancase.com/insights/)
 - [남산 소개](https://namsancase.com/expertise/)
 - [상담 신청](https://namsancase.com/contact/)
 
