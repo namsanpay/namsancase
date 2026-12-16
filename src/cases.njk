@@ -1,56 +1,42 @@
 ---
 layout: base.njk
-title: 사례·해설
-description: 남산 인사분쟁 해결센터의 업무 수행사례와 기업 인사노무 실무 해설. 사례는 고객사가 특정되지 않도록 익명화하고 공개 가능 여부를 확인한 뒤 게시합니다.
+title: 수행사례
+description: 노무법인 남산이 회사 측에서 수행한 직장 내 괴롭힘 외부조사, 징계조사, 노동위원회 사건의 실제 사례. 고객사가 특정되지 않도록 익명화하고 공개 가능 여부를 확인한 뒤 게시합니다.
 permalink: /cases/
 ---
-<div class="sub-hero"><nav class="crumbs wrap" aria-label="위치"><a href="/">홈</a> › <span>사례·해설</span></nav>
+<div class="sub-hero"><nav class="crumbs wrap" aria-label="위치"><a href="/">홈</a> › <span>수행사례</span></nav>
 <section class="wrap page-head">
-  <p class="eyebrow">사례·해설</p>
-  <h1>사례·해설</h1>
-  <p>노무법인 남산이 수행한 기업 측 사건과 판례·실무 해설을 업무 분야별로 모았습니다.</p>
+  <p class="eyebrow">수행사례</p>
+  <h1>수행사례</h1>
+  <p>노무법인 남산이 회사 측에서 수행한 외부조사와 노동위원회 사건을 업무 분야별로 모았습니다.</p>
 </section></div>
 
 <section class="wrap section" id="board">
-  <div class="board-filter" role="group" aria-label="글 종류">
-    <button type="button" class="chip on" data-f="all">전체</button>
-    <button type="button" class="chip" data-f="수행사례">수행사례</button>
-    <button type="button" class="chip" data-f="판례 해설">판례 해설</button>
-    <button type="button" class="chip" data-f="실무 해설">실무 해설</button>
-    {% set hasQ = false %}{% for c in cases %}{% if c.type == "인사노무 Q&A" %}{% set hasQ = true %}{% endif %}{% endfor %}
-    {% if hasQ %}<button type="button" class="chip" data-f="인사노무 Q&A">인사노무 Q&A</button>{% endif %}
+  <div class="board-filter" role="group" aria-label="업무 분야">
     <select class="area-sel" aria-label="업무 분야">
       <option value="all">업무 분야 전체</option>
       {% for sv in svc %}<option value="{{ sv.id }}">{{ sv.title }}</option>{% endfor %}
     </select>
   </div>
   <ul class="board">
-    {% for c in cases %}
-    <li class="card" id="{{ c.id }}" data-type="{{ c.type }}" data-area="{{ c.area | join(' ') }}">
+    {% for c in cases %}{% if c.type == "수행사례" %}
+    <li class="card" id="{{ c.id }}" data-area="{{ c.area | join(' ') }}">
       <p class="meta"><span class="tag">{{ c.type }}</span><span>{{ c.forum }}</span></p>
       <h2>{{ c.title }}</h2>
       <p>{{ c.summary }}</p>
       <p class="point"><strong>실무 포인트</strong> {{ c.point }}</p>
-      <p class="links">{% for id in c.area %}{% set r = svc | byId(id) %}<a href="{{ r.url }}">{{ r.short }}</a>{% endfor %}<a class="src" href="{{ c.src }}" target="_blank" rel="noopener">전문 보기 · 노무법인 남산 →</a></p>
+      <p class="links">{% for id in c.area %}{% set r = svc | byId(id) %}<a href="{{ r.url }}">{{ r.short }}</a>{% endfor %}{% if c.src %}<a class="src" href="{{ c.src }}" target="_blank" rel="noopener">전문 보기 · 노무법인 남산 →</a>{% endif %}</p>
     </li>
-    {% endfor %}
-    {% for p in collections.posts %}
-    <li class="card" data-type="실무 해설" data-area="{{ p.data.services | join(' ') }}">
-      <p class="meta"><span class="tag">실무 해설</span><span>{{ p.data.category }}</span></p>
-      <h2><a href="{{ p.url }}">{{ p.data.title }}</a></h2>
-      {% if p.data.description %}<p>{{ p.data.description }}</p>{% endif %}
-      <p class="links"><a class="src" href="{{ p.url }}">해설 읽기 →</a></p>
-    </li>
-    {% endfor %}
+    {% endif %}{% endfor %}
   </ul>
+  <p class="empty" hidden>이 분야에 게시된 수행사례가 없습니다.</p>
   <p class="note">수행사례는 고객사가 특정되지 않도록 익명 처리한 노무법인 남산의 실제 사건입니다. 결과는 개별 사건의 사실관계에 따른 것으로, 같은 결론을 보장하지 않습니다.</p>
 </section>
 <script>
-(function(){var t='all',a='all',cards=[].slice.call(document.querySelectorAll('.board .card'));
-function f(){cards.forEach(function(c){var ok=(t==='all'||c.dataset.type===t)&&(a==='all'||(' '+c.dataset.area+' ').indexOf(' '+a+' ')>-1);c.hidden=!ok;});}
-[].forEach.call(document.querySelectorAll('.board-filter .chip'),function(b){b.addEventListener('click',function(){t=b.dataset.f;[].forEach.call(document.querySelectorAll('.board-filter .chip'),function(x){x.classList.toggle('on',x===b)});f();});});
-document.querySelector('.area-sel').addEventListener('change',function(e){a=e.target.value;f();});
-var q=new URLSearchParams(location.search).get('area');if(q){a=q;document.querySelector('.area-sel').value=q;f();}})();
+(function(){var a='all',cards=[].slice.call(document.querySelectorAll('.board .card')),empty=document.querySelector('.empty');
+function f(){var n=0;cards.forEach(function(c){var ok=(a==='all'||(' '+c.dataset.area+' ').indexOf(' '+a+' ')>-1);c.hidden=!ok;if(ok)n++;});empty.hidden=n>0;}
+var sel=document.querySelector('.area-sel');sel.addEventListener('change',function(e){a=e.target.value;f();});
+var q=new URLSearchParams(location.search).get('area');if(q){a=q;sel.value=q;f();}})();
 </script>
 
 <section class="wrap section section-last">
@@ -61,9 +47,9 @@ var q=new URLSearchParams(location.search).get('area');if(q){a=q;document.queryS
 {
   "@context": "https://schema.org",
   "@type": "ItemList",
-  "name": "남산 인사분쟁 해결센터 수행사례·판례 해설",
-  "itemListElement": [{% for c in cases %}
-    { "@type": "ListItem", "position": {{ loop.index }}, "item": { "@type": "Article", "headline": {{ c.title | dump | safe }}, "description": {{ c.summary | dump | safe }}, "url": "{{ site.url }}/cases/#{{ c.id }}", "isBasedOn": "{{ c.src }}", "publisher": { "@id": "{{ site.url }}/#org" } } }{% if not loop.last %},{% endif %}{% endfor %}
+  "name": "남산 인사분쟁 해결센터 수행사례",
+  "itemListElement": [{% set k = 0 %}{% for c in cases %}{% if c.type == "수행사례" %}{% set k = k + 1 %}{% if k > 1 %},{% endif %}
+    { "@type": "ListItem", "position": {{ k }}, "item": { "@type": "Article", "headline": {{ c.title | dump | safe }}, "description": {{ c.summary | dump | safe }}, "url": "{{ site.url }}/cases/#{{ c.id }}"{% if c.src %}, "isBasedOn": "{{ c.src }}"{% endif %}, "publisher": { "@id": "{{ site.url }}/#org" } } }{% endif %}{% endfor %}
   ]
 }
 </script>

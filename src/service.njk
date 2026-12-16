@@ -62,12 +62,12 @@ eleventyComputed:
   </div>
   {% endif %}
 
-{% set rc = [] %}{% for c in cases %}{% if s.id in c.area %}{% set rc = (rc.push(c), rc) %}{% endif %}{% endfor %}
+{% set rc = [] %}{% for c in cases %}{% if s.id in c.area and c.type != '인사노무 Q&A' %}{% set rc = (rc.push(c), rc) %}{% endif %}{% endfor %}
   {% if rc.length %}
   <div class="svc-sec svc-cases">
     <h2>관련 수행사례·판례</h2>
-    <ul>{% for c in rc.slice(0, 6) %}<li><a href="/cases/#{{ c.id }}"><span class="tag">{{ c.type }}</span><strong>{{ c.title }}</strong><span class="f">{{ c.forum }}</span></a></li>{% endfor %}</ul>
-    <p class="more-l"><a href="/cases/?area={{ s.id }}">이 분야 사례·해설 모두 보기 →</a></p>
+    <ul>{% for c in rc.slice(0, 6) %}<li><a href="{{ '/cases/' if c.type == '수행사례' else '/insights/' }}#{{ c.id }}"><span class="tag">{{ c.type }}</span><strong>{{ c.title }}</strong><span class="f">{{ c.forum }}</span></a></li>{% endfor %}</ul>
+    <p class="more-l"><a href="/cases/?area={{ s.id }}">이 분야 수행사례 보기 →</a> <a href="/insights/?area={{ s.id }}">관련 해설 보기 →</a></p>
   </div>
   {% endif %}
 

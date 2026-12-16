@@ -52,7 +52,8 @@
           {% for h in home %}<a href="{{ h.url }}">{{ h.title }}</a>{% endfor %}
         </div>
       </div>
-      <a class="nav-a" href="/cases/"{% if page.url == '/cases/' or page.url.startsWith('/insights/') %} aria-current="page"{% endif %}>사례·해설</a>
+      <a class="nav-a" href="/cases/"{% if page.url == '/cases/' %} aria-current="page"{% endif %}>수행사례</a>
+      <a class="nav-a" href="/insights/"{% if page.url.startsWith('/insights/') %} aria-current="page"{% endif %}>해설</a>
       <a class="nav-a" href="/expertise/"{% if page.url == '/expertise/' %} aria-current="page"{% endif %}>남산 소개</a>
       <a class="btn btn-sm nav-cta" href="/contact/"{% if page.url == '/contact/' %} aria-current="page"{% endif %}>상담 신청</a>
       <div class="nav-sites">

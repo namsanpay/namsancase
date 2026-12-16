@@ -23,7 +23,16 @@
 - 통합: /dismissal/termination/ → /dismissal/disciplinary/, /prevention/ → /personnel/ (src/_data/moved.js, meta refresh + canonical + noindex)
 - 배포: 대표 승인 후 이 브랜치를 source에 병합하고 _site를 main에 올림
 
-## 2026-12-09 인사노무 Q&A 100선 요약 카드 (대표 승인: 견본 형식)
+## 2026-12-17 메뉴 개편·Q&A 범위 축소 (대표 지시)
+- 메뉴: '사례·해설' → '수행사례'(/cases/, 수행사례 카드만) + '해설'(/insights/, 판례 해설·실무 해설·인사노무 Q&A)
+- 인사노무 Q&A는 센터 업무와 관련된 **73~95번(징계·해고·사직·휴직·병가·산재)만** 게재. 1~72번, 96~100번은 namsancase에 올리지 않음(본사에만 게시)
+- 73~95번 23건은 2026-12-17 원고(Drive ID 19RLF5aK9LXlyMQNXRYtW-4kkKPIzbid5) 기준으로 일괄 게재. 본사 원문이 아직 없어 src 없이 게시 → 본사에 해당 번호가 게시되면 src만 추가
+- area: 73~82 ["S04"], 83~90 ["S04","S10"], 91~95 ["S09"]
+- **매일 본사 게시분을 namsancase에 요약 카드로 옮기던 작업은 중단.** 할 일은 본사에 73~95번이 올라올 때 해당 카드에 src를 채우는 것뿐
+- 카드 src가 없으면 '전문 보기' 링크는 표시되지 않음(cases.njk, insights.njk)
+
+## (종전) 2026-12-09 인사노무 Q&A 100선 요약 카드 — 2026-12-17부로 위 기준으로 대체
+ (대표 승인: 견본 형식)
 - 원고: 공용드라이브 원고자료 '노무법인남산자문100선_통합본_검토반영.docx' (Drive ID 15tmP1Gj2MooTJjkzFg5sgCXD190zEINx) → 2026-12-10 보강본 '노무법인남산자문100선_통합본_검토반영_징계판례보완.docx'(ID 19RLF5aK9LXlyMQNXRYtW-4kkKPIzbid5)로 교체됨(기존 파일은 휴지통)
 - 본사(namsanhr.com)에 그록봇이 매일 오전 10시 전후 5편씩 게시 → 게시된 글만 요약 카드로 src/_data/cases.js 끝에 추가
 - 카드: id "q{번호}", type "인사노무 Q&A", forum = 장 이름(예: "연차휴가"), title = 원고 질문 문장(★ 제외), summary 2~3문장, point 1~2문장, src = 본사 원문 주소

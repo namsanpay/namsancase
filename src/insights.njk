@@ -1,37 +1,68 @@
 ---
 layout: base.njk
-title: 기업 인사노무 실무 해설
-description: 괴롭힘 조사, 징계조사, 근로자성, 노동위원회 대응까지 기업이 묻는 질문에 답합니다.
+title: 해설
+description: 직장 내 괴롭힘, 징계·해고, 노동위원회 사건에 관한 판례 해설과 실무 해설, 징계·해고·휴직 인사노무 Q&A.
 permalink: /insights/
 ---
-<div class="sub-hero"><section class="wrap page-head">
-  <p class="eyebrow">실무 해설</p>
-  <h1>기업 인사노무 실무 해설</h1>
-  <p>괴롭힘 조사, 징계조사, 근로자성, 노동위원회 대응까지 기업이 묻는 질문에 답합니다.</p>
+<div class="sub-hero"><nav class="crumbs wrap" aria-label="위치"><a href="/">홈</a> › <span>해설</span></nav>
+<section class="wrap page-head">
+  <p class="eyebrow">해설</p>
+  <h1>판례·실무 해설</h1>
+  <p>기업 인사분쟁에서 자주 다투어지는 판례와 실무 쟁점을 회사 측 관점에서 정리했습니다.</p>
 </section></div>
 
-<section class="wrap section-last">
-  <div class="tabs" role="group" aria-label="분류">
-    <button type="button" class="tab" aria-pressed="true" data-cat="">전체</button>
-    {% for c in site.categories %}<button type="button" class="tab" aria-pressed="false" data-cat="{{ c }}">{{ c }}</button>{% endfor %}
+<section class="wrap section" id="board">
+  <div class="board-filter" role="group" aria-label="글 종류">
+    <button type="button" class="chip on" data-f="all">전체</button>
+    <button type="button" class="chip" data-f="판례 해설">판례 해설</button>
+    <button type="button" class="chip" data-f="실무 해설">실무 해설</button>
+    <button type="button" class="chip" data-f="인사노무 Q&A">인사노무 Q&A</button>
+    <select class="area-sel" aria-label="업무 분야">
+      <option value="all">업무 분야 전체</option>
+      {% for sv in svc %}<option value="{{ sv.id }}">{{ sv.title }}</option>{% endfor %}
+    </select>
   </div>
-  <ul class="post-list">
-    {% for post in collections.posts %}
-    <li data-cat="{{ post.data.category }}"><a href="{{ post.url }}"><span class="cat">{{ post.data.category }}</span><span class="post-title">{{ post.data.title }}</span></a></li>
+  <ul class="board">
+    {% for p in collections.posts %}
+    <li class="card" data-type="실무 해설" data-area="{{ p.data.services | join(' ') }}">
+      <p class="meta"><span class="tag">실무 해설</span><span>{{ p.data.category }}</span></p>
+      <h2><a href="{{ p.url }}">{{ p.data.title }}</a></h2>
+      {% if p.data.description %}<p>{{ p.data.description }}</p>{% endif %}
+      <p class="links"><a class="src" href="{{ p.url }}">해설 읽기 →</a></p>
+    </li>
     {% endfor %}
+    {% for c in cases %}{% if c.type != "수행사례" %}
+    <li class="card" id="{{ c.id }}" data-type="{{ c.type }}" data-area="{{ c.area | join(' ') }}">
+      <p class="meta"><span class="tag">{{ c.type }}</span><span>{{ c.forum }}</span></p>
+      <h2>{{ c.title }}</h2>
+      <p>{{ c.summary }}</p>
+      <p class="point"><strong>실무 포인트</strong> {{ c.point }}</p>
+      <p class="links">{% for id in c.area %}{% set r = svc | byId(id) %}<a href="{{ r.url }}">{{ r.short }}</a>{% endfor %}{% if c.src %}<a class="src" href="{{ c.src }}" target="_blank" rel="noopener">전문 보기 · 노무법인 남산 →</a>{% endif %}</p>
+    </li>
+    {% endif %}{% endfor %}
   </ul>
-  <p class="empty" {% if collections.posts.length %}hidden{% endif %}>등록된 글이 없습니다.</p>
+  <p class="empty" hidden>조건에 맞는 글이 없습니다.</p>
+  <p class="note">해설은 일반적인 기준을 설명한 것으로, 개별 사건의 결론은 취업규칙·단체협약과 구체적인 사실관계에 따라 달라질 수 있습니다.</p>
 </section>
 <script>
-(() => {
-  const tabs = document.querySelectorAll('.tab'), items = document.querySelectorAll('.post-list li'), empty = document.querySelector('.empty');
-  function apply(cat) {
-    let n = 0;
-    items.forEach((li) => { const show = !cat || li.dataset.cat === cat; li.hidden = !show; if (show) n++; });
-    empty.hidden = n > 0;
-    tabs.forEach((t) => t.setAttribute('aria-pressed', String(t.dataset.cat === cat)));
-  }
-  tabs.forEach((t) => t.addEventListener('click', () => { const cat = t.dataset.cat; history.replaceState(null, '', cat ? '?cat=' + encodeURIComponent(cat) : location.pathname); apply(cat); }));
-  const q = new URLSearchParams(location.search).get('cat'); if (q) apply(q);
-})();
+(function(){var t='all',a='all',cards=[].slice.call(document.querySelectorAll('.board .card')),empty=document.querySelector('.empty');
+function f(){var n=0;cards.forEach(function(c){var ok=(t==='all'||c.dataset.type===t)&&(a==='all'||(' '+c.dataset.area+' ').indexOf(' '+a+' ')>-1);c.hidden=!ok;if(ok)n++;});empty.hidden=n>0;}
+[].forEach.call(document.querySelectorAll('.board-filter .chip'),function(b){b.addEventListener('click',function(){t=b.dataset.f;[].forEach.call(document.querySelectorAll('.board-filter .chip'),function(x){x.classList.toggle('on',x===b)});f();});});
+var sel=document.querySelector('.area-sel');sel.addEventListener('change',function(e){a=e.target.value;f();});
+var p=new URLSearchParams(location.search),q=p.get('area'),ty=p.get('type');if(q){a=q;sel.value=q;}if(ty){t=ty;[].forEach.call(document.querySelectorAll('.board-filter .chip'),function(x){x.classList.toggle('on',x.dataset.f===ty)});}if(q||ty)f();})();
+</script>
+
+<section class="wrap section section-last">
+    {% set consultRole = "" %}{% include "consult.njk" %}
+</section>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": "남산 인사분쟁 해결센터 판례·실무 해설",
+  "itemListElement": [{% set k = 0 %}{% for c in cases %}{% if c.type != "수행사례" %}{% set k = k + 1 %}{% if k > 1 %},{% endif %}
+    { "@type": "ListItem", "position": {{ k }}, "item": { "@type": "Article", "headline": {{ c.title | dump | safe }}, "description": {{ c.summary | dump | safe }}, "url": "{{ site.url }}/insights/#{{ c.id }}"{% if c.src %}, "isBasedOn": "{{ c.src }}"{% endif %}, "publisher": { "@id": "{{ site.url }}/#org" } } }{% endif %}{% endfor %}
+  ]
+}
 </script>
