@@ -8,7 +8,7 @@ permalink: /insights/
 <section class="wrap page-head">
   <p class="eyebrow">해설</p>
   <h1>판례·실무 해설</h1>
-  <p>기업 인사분쟁에서 자주 다투어지는 판례와 실무 쟁점을 회사 측 관점에서 정리했습니다.</p>
+  <p>인사분쟁에서 자주 다투어지는 판례와 실무 쟁점을 실무 관점에서 정리했습니다.</p>
 </section></div>
 
 <section class="wrap section" id="board">
@@ -60,7 +60,7 @@ var p=new URLSearchParams(location.search),q=p.get('area'),ty=p.get('type');if(q
 {
   "@context": "https://schema.org",
   "@type": "ItemList",
-  "name": "남산 인사분쟁 해결센터 판례·실무 해설",
+  "name": "{{ site.center }} 판례·실무 해설",
   "itemListElement": [{% set k = 0 %}{% for c in cases %}{% if c.type != "수행사례" %}{% set k = k + 1 %}{% if k > 1 %},{% endif %}
     { "@type": "ListItem", "position": {{ k }}, "item": { "@type": "Article", "headline": {{ c.title | dump | safe }}, "description": {{ c.summary | dump | safe }}, "url": "{{ site.url }}/insights/#{{ c.id }}"{% if c.src %}, "isBasedOn": "{{ c.src }}"{% endif %}, "publisher": { "@id": "{{ site.url }}/#org" } } }{% endif %}{% endfor %}
   ]

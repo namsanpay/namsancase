@@ -2,10 +2,11 @@
 // 연락처는 노무법인 남산 공식 대표 연락처(남산PAY와 동일). 사건 담당 노무사가 정해지면 contact.name 등을 채웁니다.
 export default {
   name: "노무법인 남산",
-  center: "남산 인사분쟁 해결센터",
+  center: "남산 개별분쟁 지원센터",
+  centerSub: "징계·괴롭힘·노동위원회 대응",
   centerEn: "NAMSAN DISPUTE RESOLUTION CENTER",
   url: "https://namsancase.com",
-  updated: "2026. 12. 15.",
+  updated: "2026. 12. 17.",
   hotline: "010-7561-3800", // 법인 상담 휴대폰(듀얼번호)
   kakao: "https://pf.kakao.com/_jYxhxmX", // 카카오톡 채널 (비즈니스 심사 중, 2026.12.6)
   team: [
@@ -18,10 +19,10 @@ export default {
     { name: "조현주", title: "공인노무사", area: "인력관리 및 조직 내 갈등 대응", url: "/personnel/" },
   ],
 
-  updatedISO: "2026-12-15",
-  title: "남산 인사분쟁 해결센터 | 노무법인 남산",
-  tagline: "기업의 인사분쟁, 조사부터 해결까지.",
-  description: "직장 내 괴롭힘 외부조사, 임직원 비위·징계조사, 징계·해고 자문, 인력관리 및 조직 내 갈등 대응, 근로자성 분쟁, 노동위원회 사건 대리.",
+  updatedISO: "2026-12-17",
+  title: "남산 개별분쟁 지원센터 | 징계·괴롭힘 외부조사·노동위원회 대응 – 노무법인 남산",
+  tagline: "징계·괴롭힘·부당해고 분쟁, 조사부터 노동위원회까지 체계적으로 대응합니다.",
+  description: "기업·근로자 모두 상담 가능. 직장 내 괴롭힘 외부조사, 임직원 비위·징계조사, 징계·해고 자문, 인력관리 및 조직 내 갈등 대응, 근로자성 분쟁, 노동위원회 사건 대리.",
 
   phone: "02-585-7747~8",
   email: "namsan@namsanhr.com",

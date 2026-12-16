@@ -7,7 +7,7 @@ export default {
     "@type": ["Organization", "LegalService"],
     "@id": `${site.url}/#org`,
     name: site.center,
-    alternateName: ["노무법인 남산 인사분쟁 해결센터", site.centerEn],
+    alternateName: ["노무법인 남산 개별분쟁 지원센터", "남산 인사분쟁 해결센터", site.centerEn],
     parentOrganization: { "@type": "Organization", name: site.name, url: site.mainSite },
     url: `${site.url}/`,
     logo: `${site.url}/assets/brand/namsan-logo-color.png`,

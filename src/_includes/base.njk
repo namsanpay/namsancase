@@ -41,7 +41,7 @@
 {% set arr %}<svg class="arr" viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M4.5 2.5 8 6l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>{% endset %}
 <header class="site-header">
   <div class="wrap header-inner">
-    <a class="brand" href="/" aria-label="{{ site.center }} 홈 · {{ site.name }}"><img class="brand-mark" src="/assets/brand/namsan-mark.svg" alt="" width="44" height="42"><img class="brand-wm" src="/assets/brand/namsan-wordmark.svg" alt="" width="132" height="28"><span class="brand-div" aria-hidden="true"></span><span class="brand-pay2"><strong>남산 인사분쟁 해결센터</strong><em>징계·괴롭힘·노동위원회 대응</em></span></a>
+    <a class="brand" href="/" aria-label="{{ site.center }} 홈 · {{ site.name }}"><img class="brand-mark" src="/assets/brand/namsan-mark.svg" alt="" width="44" height="42"><img class="brand-wm" src="/assets/brand/namsan-wordmark.svg" alt="" width="132" height="28"><span class="brand-div" aria-hidden="true"></span><span class="brand-pay2"><strong>{{ site.center }}</strong><em>{{ site.centerSub }}</em></span></a>
     <button type="button" class="menu-btn" aria-expanded="false" aria-controls="site-nav" aria-label="메뉴 열기"><span></span><span></span><span></span></button>
     <div class="header-right">
     <div class="util"><a href="{{ site.mainSite }}" rel="noopener">노무법인 남산</a><a href="{{ site.paySite }}" rel="noopener">남산PAY</a></div>
@@ -74,12 +74,12 @@
     <nav class="network-links" aria-label="노무법인 남산 운영 홈페이지">
       <a href="{{ site.mainSite }}" rel="noopener"><strong>노무법인 남산</strong><span>namsanhr.com</span></a>
       <a href="{{ site.paySite }}" rel="noopener"><strong>남산PAY</strong><span>namsanpay.com · 급여아웃소싱</span></a>
-      <a href="{{ site.url }}/" aria-current="true"><strong>남산 인사분쟁 해결센터</strong><span>namsancase.com · 기업 인사분쟁</span></a>
+      <a href="{{ site.url }}/" aria-current="true"><strong>{{ site.center }}</strong><span>namsancase.com · 징계·괴롭힘·노동위원회</span></a>
     </nav>
   </div>
   <div class="wrap footer-inner">
     <div class="footer-col">
-      <span class="brand footer-brand"><img class="brand-mark" src="/assets/brand/namsan-mark.svg" alt="" width="44" height="42"><img class="brand-wm" src="/assets/brand/namsan-wordmark.svg" alt="" width="132" height="28"><span class="brand-div" aria-hidden="true"></span><span class="brand-pay2"><strong>남산 인사분쟁 해결센터</strong><em>징계·괴롭힘·노동위원회 대응</em></span></span>
+      <span class="brand footer-brand"><img class="brand-mark" src="/assets/brand/namsan-mark.svg" alt="" width="44" height="42"><img class="brand-wm" src="/assets/brand/namsan-wordmark.svg" alt="" width="132" height="28"><span class="brand-div" aria-hidden="true"></span><span class="brand-pay2"><strong>{{ site.center }}</strong><em>{{ site.centerSub }}</em></span></span>
       <strong>{{ site.name }}</strong>
       {% if site.ceo %}<span>대표 공인노무사 {{ site.ceo }}</span>{% endif %}
       {% if site.hotline %}<span>휴대폰 <a href="tel:{{ site.hotline }}">{{ site.hotline }}</a></span>{% endif %}
