@@ -8,6 +8,7 @@ export default {
   PIPA: { label: "개인정보 보호법", pub: "국가법령정보센터", url: "https://www.law.go.kr/법령/개인정보보호법" },
 
   MOEL_MANUAL: { label: "직장 내 괴롭힘 예방·대응 매뉴얼(2026. 7.)", pub: "고용노동부", url: "https://www.moel.go.kr/policy/policydata/view.do?bbs_seq=20260701008" },
+  NAMSAN_MOEL_MANUAL: { label: "직장 내 괴롭힘 예방·대응 매뉴얼(2026. 7.) — 노무법인 남산 정책자료실", pub: "노무법인 남산", url: "https://www.namsanhr.com/bbs/board.php?bo_table=policy&wr_id=5" },
   MOEL_GUIDE_2026: { label: "2026년 직장 내 괴롭힘 신고사건 처리지침 개정(2026. 4.) — 주요 내용 해설", pub: "법무법인 태평양", url: "https://www.bkl.co.kr/law/insight/newsletter/6573" },
   MOEL_PR: { label: "직장 내 괴롭힘 '셀프조사' 막고 판단 기준은 더 명확하게(2026. 7. 2. 보도자료)", pub: "고용노동부", url: "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=19610" },
   NLRC: { label: "중앙노동위원회", pub: "중앙노동위원회", url: "https://www.nlrc.go.kr/" },

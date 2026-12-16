@@ -122,7 +122,8 @@ export default [
       "LSA76",
       "MOEL_MANUAL",
       "MOEL_PR",
-      "MOEL_GUIDE_2026"
+      "MOEL_GUIDE_2026",
+      "NAMSAN_MOEL_MANUAL"
     ],
     "related": [
       "S03",
