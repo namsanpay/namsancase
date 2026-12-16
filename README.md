@@ -29,6 +29,10 @@
 - 통합: /dismissal/termination/ → /dismissal/disciplinary/, /prevention/ → /personnel/ (src/_data/moved.js, meta refresh + canonical + noindex)
 - 배포: 대표 승인 후 이 브랜치를 source에 병합하고 _site를 main에 올림
 
+## 2026-12-17 개별 페이지 생성
+- src/case-item.njk: cases.js 항목마다 개별 페이지 자동 생성 — 수행사례 /cases/{id}/, 판례 해설·인사노무 Q&A /insights/{id}/
+- 목록·업무 페이지·사이트맵·llms.txt가 개별 페이지로 연결됨. Q&A는 FAQPage, 그 외는 Article 구조화 데이터
+
 ## 2026-12-17 메뉴 개편·Q&A 범위 축소 (대표 지시)
 - 메뉴: '사례·해설' → '수행사례'(/cases/, 수행사례 카드만) + '해설'(/insights/, 판례 해설·실무 해설·인사노무 Q&A)
 - 인사노무 Q&A는 센터 업무와 관련된 **73~95번(징계·해고·사직·휴직·병가·산재)만** 게재. 1~72번, 96~100번은 namsancase에 올리지 않음(본사에만 게시)

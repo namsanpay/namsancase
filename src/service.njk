@@ -66,7 +66,7 @@ eleventyComputed:
   {% if rc.length %}
   <div class="svc-sec svc-cases">
     <h2>관련 수행사례·판례</h2>
-    <ul>{% for c in rc.slice(0, 6) %}<li><a href="{{ '/cases/' if c.type == '수행사례' else '/insights/' }}#{{ c.id }}"><span class="tag">{{ c.type }}</span><strong>{{ c.title }}</strong><span class="f">{{ c.forum }}</span></a></li>{% endfor %}</ul>
+    <ul>{% for c in rc.slice(0, 6) %}<li><a href="{{ '/cases/' if c.type == '수행사례' else '/insights/' }}{{ c.id }}/"><span class="tag">{{ c.type }}</span><strong>{{ c.title }}</strong><span class="f">{{ c.forum }}</span></a></li>{% endfor %}</ul>
     <p class="more-l"><a href="/cases/?area={{ s.id }}">이 분야 수행사례 보기 →</a> <a href="/insights/?area={{ s.id }}">관련 해설 보기 →</a></p>
   </div>
   {% endif %}

@@ -1,0 +1,82 @@
+---
+layout: base.njk
+pagination:
+  data: cases
+  size: 1
+  alias: c
+permalink: "{{ ('/cases/' if c.type == '수행사례' else '/insights/') + c.id + '/' }}"
+eleventyComputed:
+  title: "{{ c.title | safe }}"
+  description: "{{ c.summary | safe }}"
+---
+{% set isCase = c.type == "수행사례" %}
+{% set listUrl = "/cases/" if isCase else "/insights/" %}
+{% set listName = "수행사례" if isCase else "해설" %}
+<nav class="crumbs wrap-narrow" aria-label="위치"><a href="/">홈</a> › <a href="{{ listUrl }}">{{ listName }}</a> › <span>{{ c.type }}</span></nav>
+<article class="article">
+  <p><a class="cat" href="{{ listUrl }}{% if not isCase %}?type={{ c.type | urlencode }}{% endif %}">{{ c.type }}</a></p>
+  <h1>{{ c.title }}</h1>
+  <p class="meta">{{ c.forum }} · {{ site.center }}</p>
+  <div class="prose">
+    <h2>{{ "사건 요지와 결과" if isCase else ("핵심 답변" if c.type == "인사노무 Q&A" else "판단 요지") }}</h2>
+    <p>{{ c.summary }}</p>
+    <h2>실무 포인트</h2>
+    <p>{{ c.point }}</p>
+    {% if isCase %}<p class="note">고객사가 특정되지 않도록 익명 처리한 노무법인 남산의 실제 사건입니다. 결과는 개별 사건의 사실관계에 따른 것으로, 같은 결론을 보장하지 않습니다.</p>
+    {% else %}<p class="note">일반적인 기준을 설명한 것으로, 개별 사건의 결론은 취업규칙·단체협약과 구체적인 사실관계에 따라 달라질 수 있습니다.</p>{% endif %}
+    {% if c.src %}<p><a class="src" href="{{ c.src }}" target="_blank" rel="noopener">전문 보기 · 노무법인 남산 →</a></p>{% endif %}
+  </div>
+
+  {% if c.area and c.area.length %}
+  <div class="rel-svc">
+    <p class="refs-h">관련 업무</p>
+    <ul>{% for id in c.area %}{% set s = svc | byId(id) %}<li><a href="{{ s.url }}">{{ s.title }}</a></li>{% endfor %}</ul>
+  </div>
+  {% endif %}
+
+  {% set rel = [] %}{% for x in cases %}{% if x.id != c.id and rel.length < 4 %}{% for a in c.area %}{% if a in x.area and not (x in rel) %}{% set rel = (rel.push(x), rel) %}{% endif %}{% endfor %}{% endif %}{% endfor %}
+  {% if rel.length %}
+  <div class="rel-svc">
+    <p class="refs-h">관련 사례·해설</p>
+    <ul>{% for x in rel %}<li><a href="{{ ('/cases/' if x.type == '수행사례' else '/insights/') + x.id + '/' }}">[{{ x.type }}] {{ x.title }}</a></li>{% endfor %}</ul>
+  </div>
+  {% endif %}
+
+  {% set consultRole = "" %}{% include "consult.njk" %}
+</article>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {% if c.type == "인사노무 Q&A" %}
+    {
+      "@type": "FAQPage",
+      "mainEntity": [{ "@type": "Question", "name": {{ c.title | dump | safe }}, "acceptedAnswer": { "@type": "Answer", "text": {{ (c.summary + " " + c.point) | dump | safe }} } }]
+    },
+    {% else %}
+    {
+      "@type": "Article",
+      "headline": {{ c.title | dump | safe }},
+      "description": {{ c.summary | dump | safe }},
+      "articleSection": {{ c.type | dump | safe }},
+      "about": {{ c.forum | dump | safe }},
+      "dateModified": "{{ site.updatedISO }}",
+      "author": { "@type": "Organization", "name": "{{ site.name }}", "@id": "{{ site.url }}/#org" },
+      "publisher": { "@id": "{{ site.url }}/#org" },
+      "mainEntityOfPage": "{{ site.url }}{{ page.url }}",
+      {% if c.src %}"isBasedOn": "{{ c.src }}",{% endif %}
+      "inLanguage": "ko-KR"
+    },
+    {% endif %}
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "홈", "item": "{{ site.url }}/" },
+        { "@type": "ListItem", "position": 2, "name": "{{ listName }}", "item": "{{ site.url }}{{ listUrl }}" },
+        { "@type": "ListItem", "position": 3, "name": {{ c.title | dump | safe }}, "item": "{{ site.url }}{{ page.url }}" }
+      ]
+    }
+  ]
+}
+</script>

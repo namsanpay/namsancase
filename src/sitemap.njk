@@ -13,6 +13,9 @@ eleventyExcludeFromCollections: true
   <url><loc>{{ site.url }}/expertise/</loc></url>
   <url><loc>{{ site.url }}/insights/</loc></url>
   <url><loc>{{ site.url }}/contact/</loc></url>
+  {%- for c in cases %}
+  <url><loc>{{ site.url }}{{ '/cases/' if c.type == '수행사례' else '/insights/' }}{{ c.id }}/</loc></url>
+  {%- endfor %}
   {%- for post in collections.posts %}
   <url><loc>{{ site.url }}{{ post.url }}</loc><lastmod>{{ post.date | iso }}</lastmod></url>
   {%- endfor %}
