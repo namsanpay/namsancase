@@ -411,7 +411,7 @@ body.home .site-header{position:absolute;left:0;right:0;top:0;z-index:30;backgro
 .site-footer .footer-col strong{color:#fff;font-size:16px}
 .site-footer a{color:#E6D3A0;text-decoration:none}.site-footer a:hover{color:#fff}
 .site-footer .footer-brand{background:#fff;padding:10px 16px;border-radius:10px;width:fit-content;margin-bottom:8px}
-.site-footer .footer-brand .brand-pay2 strong{font-size:19px}.site-footer .footer-brand .brand-pay2 em{font-size:12px}
+.site-footer .footer-brand .brand-pay2 strong{font-size:19px;color:var(--navy)}.site-footer .footer-brand .brand-pay2 em{font-size:12px}
 .site-footer .footer-brand .brand-wm{height:22px}.site-footer .footer-brand .brand-mark{width:36px}.site-footer .footer-brand .brand-div{height:36px}
 @media (max-width:1320px){.nav{gap:0 18px}.nav-a{font-size:14.5px}.brand-wm{height:24px}.brand-pay2 strong{font-size:21px}.brand-pay2 em{font-size:13px}.brand-mark{width:40px}.quick-card strong{font-size:16.5px}}
 /* 태블릿·휴대폰 */
