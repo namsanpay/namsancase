@@ -15,6 +15,8 @@ export default {
   YULCHON_2024GUHAP202088: { label: "대전지방법원 2025. 2. 6. 선고 2024구합202088 판결 해설", pub: "법무법인 율촌", url: "https://www.yulchon.com/ko/resources/publications/legal-update-view/39800/page.do" },
   LT_2025GUHAP54175: { label: "서울행정법원 2026. 6. 18. 선고 2025구합54175 판결(징계위원회 정족수 위반)", pub: "법률신문 보도", url: "https://www.lawtimes.co.kr/news/articleView.html?idxno=225137" },
   LT_2026GAHAP1063: { label: "전주지방법원 2026. 10. 28. 선고 2026가합1063 판결 해설(법무법인 세종)", pub: "법률신문", url: "https://www.lawtimes.co.kr/news/articleView.html?idxno=230217" },
+  HERALD_GUIDE_2026: { label: "\"사장이 괴롭힌다\" 신고 땐 노동청이 직접 조사나선다 — 2026년 처리지침 개정 보도(2026. 5. 8.)", pub: "헤럴드경제", url: "https://biz.heraldcorp.com/article/10733673" },
+  HWAWOO_GUIDE_2026: { label: "직장 내 괴롭힘, 노동청이 직접 조사한다 — 처리지침 개정 해설", pub: "법무법인 화우(법률신문)", url: "https://www.lawtimes.co.kr/news/articleView.html?idxno=223101" },
   NAMSAN_MOEL_MANUAL: { label: "직장 내 괴롭힘 예방·대응 매뉴얼(2026. 7.) — 노무법인 남산 정책자료실", pub: "노무법인 남산", url: "https://www.namsanhr.com/bbs/board.php?bo_table=policy&wr_id=5" },
   MOEL_GUIDE_2026: { label: "2026년 직장 내 괴롭힘 신고사건 처리지침 개정(2026. 4.) — 주요 내용 해설", pub: "법무법인 태평양", url: "https://www.bkl.co.kr/law/insight/newsletter/6573" },
   MOEL_PR: { label: "직장 내 괴롭힘 '셀프조사' 막고 판단 기준은 더 명확하게(2026. 7. 2. 보도자료)", pub: "고용노동부", url: "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=19610" },
