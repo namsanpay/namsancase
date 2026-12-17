@@ -5,7 +5,7 @@ date: 2026-12-17T22:44:00+09:00
 category: 직장 내 괴롭힘
 description: "사업주·사업경영담당자가 행위자로 지목되면 근로감독관이 먼저 직접 조사할 수 있고, 회사 조사에서는 신고된 사용자를 배제해야 합니다."
 basis: "근로기준법 제76조의3·제116조 제1항"
-refs: ["LSA76", "MOEL_MANUAL", "MOEL_GUIDE_2026"]
+refs: ["LSA76", "MOEL_MANUAL"]
 services: ["S01"]
 permalink: /insights/ceo-reported-harassment-investigation/
 ---

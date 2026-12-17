@@ -5,7 +5,7 @@ date: 2026-12-17T22:41:00+09:00
 category: 직장 내 괴롭힘
 description: "신고인은 노동청에 진정할 수 있고, 노동청은 회사 조사가 명백히 불합리한지 기준을 정해 검토합니다. 징계를 받은 행위자는 노동위원회에 구제신청을 할 수 있습니다."
 basis: "근로기준법 제28조·제76조의3"
-refs: ["LSA76", "MOEL_GUIDE_2026", "MOEL_MANUAL"]
+refs: ["LSA76", "MOEL_MANUAL"]
 services: ["S01", "S10"]
 permalink: /insights/harassment-result-objection/
 ---

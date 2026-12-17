@@ -5,7 +5,7 @@ date: 2026-12-17T22:43:00+09:00
 category: 직장 내 괴롭힘
 description: "괴롭힘이 인정되지 않았다는 사정만으로 허위신고로 볼 수는 없지만, 의도적인 허위신고나 제도 남용은 징계사유가 될 수 있다는 판결이 있습니다."
 basis: "근로기준법 제76조의3 제2항·제6항, 제109조 제1항"
-refs: ["LSA76", "MOEL_MANUAL", "BKL_MANUAL"]
+refs: ["LSA76", "MOEL_MANUAL"]
 services: ["S01", "S03"]
 permalink: /insights/false-repeated-harassment-reports/
 ---

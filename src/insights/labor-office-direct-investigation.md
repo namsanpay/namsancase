@@ -5,7 +5,7 @@ date: 2026-12-17T22:40:00+09:00
 category: 직장 내 괴롭힘
 description: "2026년 4월 개정된 처리지침은 사용자 괴롭힘, 반복 위반, 중대 피해, 조사 거부·부실 조사, 기관장 판단 사건 등 다섯 유형을 근로감독관 직접조사 대상으로 정했습니다."
 basis: "근로기준법 제76조의3 제2항·제116조"
-refs: ["LSA76", "MOEL_MANUAL"]
+refs: []
 services: ["S01"]
 permalink: /insights/labor-office-direct-investigation/
 ---

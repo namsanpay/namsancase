@@ -192,10 +192,7 @@ export default [
       "LSA76",
       "MOEL_MANUAL",
       "MOEL_PR",
-      "MOEL_GUIDE_2026",
-      "NAMSAN_MOEL_MANUAL",
-      "BKL_MANUAL",
-      "SHINKIM_MANUAL"
+      "NAMSAN_MOEL_MANUAL"
     ],
     "related": [
       "S03",
@@ -297,10 +294,7 @@ export default [
     "refs": [
       "LSA",
       "P_2024DA250873",
-      "PIPA",
-      "BKL_MANUAL",
-      "YULCHON_2025NU7360",
-      "LT_2026GAHAP1063"
+      "PIPA"
     ],
     "related": [
       "S04",
@@ -404,10 +398,7 @@ export default [
     "refs": [
       "LSA",
       "SCOURT_EN_BANC_2026",
-      "P_2024DU61155",
-      "LT_2025GUHAP54175",
-      "YULCHON_2024GUHAP202088",
-      "YULCHON_2025NU7360"
+      "P_2024DU61155"
     ],
     "related": [
       "S03",
@@ -520,8 +511,7 @@ export default [
       "P_94DA52928",
       "P_2024DA250873",
       "P_2024DU40493",
-      "P_95DA45934",
-      "YULCHON_2025GUHAP55411"
+      "P_95DA45934"
     ],
     "related": [
       "S01",

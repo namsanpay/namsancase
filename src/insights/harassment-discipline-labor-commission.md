@@ -5,7 +5,7 @@ date: 2026-12-17T22:39:00+09:00
 category: 노동위원회
 description: "괴롭힘을 이유로 한 징계는 노동위원회에서 괴롭힘 성립 여부, 양정, 절차가 모두 다투어지므로 조사보고서의 행위별 판단과 증거가 핵심입니다."
 basis: "근로기준법 제23조·제28조·제76조의2"
-refs: ["LSA76", "LSA", "YULCHON_2024GUHAP202088", "NLRC"]
+refs: ["LSA76", "LSA", "NLRC"]
 services: ["S10", "S01", "S04"]
 permalink: /insights/harassment-discipline-labor-commission/
 ---

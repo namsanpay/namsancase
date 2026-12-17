@@ -5,7 +5,7 @@ date: 2026-12-17T22:42:00+09:00
 category: 직장 내 괴롭힘
 description: "괴롭힘이 확인되면 행위자에 대해 징계, 근무장소 변경 등 필요한 조치를 해야 하지만, 조치의 종류와 수위는 행위의 정도에 비례해야 합니다."
 basis: "근로기준법 제76조의3 제5항·제116조 제2항"
-refs: ["LSA76", "MOEL_MANUAL", "YULCHON_2024GUHAP202088"]
+refs: ["LSA76", "MOEL_MANUAL"]
 services: ["S01", "S04"]
 permalink: /insights/must-discipline-after-harassment/
 ---
