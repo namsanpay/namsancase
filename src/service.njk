@@ -24,6 +24,13 @@ eleventyComputed:
     {% if pf %}<p class="lead-person">{{ s.leadText or ("이 업무는 노무법인 남산 " + s.author + " " + pf.title + "가 담당합니다.") }} <a href="{{ pf.url }}" rel="noopener">[담당 노무사 프로필 보기]</a></p>{% endif %}
   </div>
 
+  {% if s.features %}
+  <div class="svc-sec">
+    <h2>{{ s.featuresTitle or "업무의 특징" }}</h2>
+    {% for ft in s.features %}<h3>{{ ft.h }}</h3>{% for p in ft.p %}<p>{{ p }}</p>{% endfor %}{% endfor %}
+  </div>
+  {% endif %}
+
   <div class="svc-sec">
     <h2>이런 경우 의뢰합니다</h2>
     <ul>{% for c in s.cases %}<li>{{ c }}</li>{% endfor %}</ul>
@@ -40,6 +47,15 @@ eleventyComputed:
     </table>
     {% if s.stepsNote %}<p class="note">{{ s.stepsNote }}</p>{% endif %}
   </div>
+
+  {% for ex in s.extraSections %}
+  <div class="svc-sec">
+    <h2>{{ ex.h }}</h2>
+    {% for p in ex.p %}<p>{{ p }}</p>{% endfor %}
+    {% if ex.ul %}<ul>{% for li in ex.ul %}<li>{{ li }}</li>{% endfor %}</ul>{% endif %}
+    {% for p in ex.p2 %}<p>{{ p }}</p>{% endfor %}
+  </div>
+  {% endfor %}
 
   <div class="svc-sec">
     <h2>실무 쟁점</h2>
