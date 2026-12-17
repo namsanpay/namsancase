@@ -8,6 +8,13 @@ export default {
   PIPA: { label: "개인정보 보호법", pub: "국가법령정보센터", url: "https://www.law.go.kr/법령/개인정보보호법" },
 
   MOEL_MANUAL: { label: "직장 내 괴롭힘 예방·대응 매뉴얼(2026. 7.)", pub: "고용노동부", url: "https://www.moel.go.kr/policy/policydata/view.do?bbs_seq=20260701008" },
+  BKL_MANUAL: { label: "고용노동부, 2026. 7. 2. 직장 내 괴롭힘 예방·대응 매뉴얼 발표 — 허위·반복 신고 판결 등 해설", pub: "법무법인 태평양", url: "https://www.bkl.co.kr/law/insight/newsletter/6635" },
+  SHINKIM_MANUAL: { label: "직장 내 괴롭힘 예방·대응 매뉴얼 개정(2026. 7. 2.) 주요 내용 해설", pub: "법무법인 세종", url: "https://shinkim.com/kor/media/newsletter/3367" },
+  YULCHON_2025NU7360: { label: "서울고등법원 2026. 7. 3. 선고 2025누7360 판결 해설", pub: "법무법인 율촌", url: "https://www.yulchon.com/ko/resources/publications/legal-update-view/44828/page.do" },
+  YULCHON_2025GUHAP55411: { label: "서울행정법원 2026. 8. 21. 선고 2025구합55411 판결 해설", pub: "법무법인 율촌", url: "https://www.yulchon.com/ko/resources/publications/legal-update-view/45658/page.do" },
+  YULCHON_2024GUHAP202088: { label: "대전지방법원 2025. 2. 6. 선고 2024구합202088 판결 해설", pub: "법무법인 율촌", url: "https://www.yulchon.com/ko/resources/publications/legal-update-view/39800/page.do" },
+  LT_2025GUHAP54175: { label: "서울행정법원 2026. 6. 18. 선고 2025구합54175 판결(징계위원회 정족수 위반)", pub: "법률신문 보도", url: "https://www.lawtimes.co.kr/news/articleView.html?idxno=225137" },
+  LT_2026GAHAP1063: { label: "전주지방법원 2026. 10. 28. 선고 2026가합1063 판결 해설(법무법인 세종)", pub: "법률신문", url: "https://www.lawtimes.co.kr/news/articleView.html?idxno=230217" },
   NAMSAN_MOEL_MANUAL: { label: "직장 내 괴롭힘 예방·대응 매뉴얼(2026. 7.) — 노무법인 남산 정책자료실", pub: "노무법인 남산", url: "https://www.namsanhr.com/bbs/board.php?bo_table=policy&wr_id=5" },
   MOEL_GUIDE_2026: { label: "2026년 직장 내 괴롭힘 신고사건 처리지침 개정(2026. 4.) — 주요 내용 해설", pub: "법무법인 태평양", url: "https://www.bkl.co.kr/law/insight/newsletter/6573" },
   MOEL_PR: { label: "직장 내 괴롭힘 '셀프조사' 막고 판단 기준은 더 명확하게(2026. 7. 2. 보도자료)", pub: "고용노동부", url: "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=19610" },
