@@ -7,6 +7,7 @@ description: "PIP를 운영했다는 사실 자체가 해고의 정당성을 보
 basis: "대법원 2018다253680"
 refs: ["P1"]
 services: ["S05"]
+relCases: ["c125", "c104"]
 permalink: false  # 원래 주소: /insights/pip-program-dismissal/
 draft: true # 2026-12-06 v2 개편: 센터 제외 업무(대표 확인 후 삭제 여부 결정)
 ---

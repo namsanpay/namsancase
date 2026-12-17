@@ -7,6 +7,7 @@ description: "괴롭힘이 인정되지 않았다는 사정만으로 허위신�
 basis: "근로기준법 제76조의3 제2항·제6항, 제109조 제1항"
 refs: ["LSA76", "MOEL_MANUAL"]
 services: ["S01", "S03"]
+relCases: ["c110"]
 permalink: /insights/false-repeated-harassment-reports/
 ---
 

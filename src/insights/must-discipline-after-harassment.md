@@ -7,6 +7,7 @@ description: "괴롭힘이 확인되면 행위자에 대해 징계, 근무장소
 basis: "근로기준법 제76조의3 제5항·제116조 제2항"
 refs: ["LSA76", "MOEL_MANUAL"]
 services: ["S01", "S04"]
+relCases: ["c130"]
 permalink: /insights/must-discipline-after-harassment/
 ---
 

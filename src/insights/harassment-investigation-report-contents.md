@@ -7,6 +7,7 @@ description: "조사보고서는 신고된 행위마다 확인된 사실과 괴�
 basis: "근로기준법 제76조의2·제76조의3"
 refs: ["LSA76", "MOEL_MANUAL"]
 services: ["S01", "S04"]
+relCases: ["s84", "s82"]
 permalink: /insights/harassment-investigation-report-contents/
 ---
 

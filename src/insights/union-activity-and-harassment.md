@@ -7,6 +7,7 @@ description: "조합원 사이나 노조와 비조합원 사이의 갈등도 괴
 basis: "근로기준법 제76조의2, 노동조합 및 노동관계조정법 제81조"
 refs: ["LSA76", "TULRAA"]
 services: ["S01", "S10"]
+relCases: ["c146", "c140"]
 permalink: /insights/union-activity-and-harassment/
 ---
 

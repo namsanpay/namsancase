@@ -7,6 +7,7 @@ description: "인력 구조조정의 방식에 따라 법령과 단체협약에 
 basis: "근로기준법 제24조 및 해당 사업장의 단체협약"
 refs: ["L4"]
 services: ["S08"]
+relCases: ["c106", "c147"]
 permalink: false  # 원래 주소: /insights/unionized-company-restructuring/
 draft: true # 2026-12-06 v2 개편: 센터 제외 업무(대표 확인 후 삭제 여부 결정)
 ---

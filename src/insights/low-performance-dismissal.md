@@ -7,6 +7,7 @@ description: "평가 하위등급이라는 사정만으로 해고가 당연히 �
 basis: "근로기준법 제23조, 대법원 2018다253680"
 refs: ["L3", "P1"]
 services: ["S05"]
+relCases: ["c104"]
 permalink: false  # 원래 주소: /insights/low-performance-dismissal/
 draft: true # 2026-12-06 v2 개편: 센터 제외 업무(대표 확인 후 삭제 여부 결정)
 ---

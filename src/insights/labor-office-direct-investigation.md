@@ -7,6 +7,7 @@ description: "2026년 4월 개정된 처리지침은 사용자 괴롭힘, 반복
 basis: "근로기준법 제76조의3 제2항·제116조"
 refs: []
 services: ["S01"]
+relCases: ["c110", "s79"]
 permalink: /insights/labor-office-direct-investigation/
 ---
 

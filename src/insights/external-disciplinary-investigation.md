@@ -7,6 +7,7 @@ description: "회사는 필요한 사실관계 조사 업무를 외부 전문가
 basis: "근로기준법 제23조 및 적용 인사규정"
 refs: ["L3"]
 services: ["S03", "S04"]
+relCases: ["c145", "c117", "c121"]
 permalink: /insights/external-disciplinary-investigation/
 ---
 

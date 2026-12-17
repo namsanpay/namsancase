@@ -7,6 +7,7 @@ description: "신고를 접수하면 사실 확인을 위한 객관적인 조사
 basis: "근로기준법 제76조의3"
 refs: ["L1"]
 services: ["S01"]
+relCases: ["c110", "s79"]
 permalink: /insights/harassment-report-first-response/
 ---
 

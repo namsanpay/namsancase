@@ -7,6 +7,7 @@ description: "노무법인 남산이 회사 측을 대리해 신입·계약직 �
 basis: "근로기준법 제23조 제1항·제76조의2·제76조의3, 남녀고용평등법 제14조"
 refs: ["LSA76", "MOEL_MANUAL", "NAMSAN_CASE"]
 services: ["S01", "S04", "S10"]
+relCases: ["c130"]
 permalink: /insights/harassment-perpetrator-dismissal-case/
 ---
 

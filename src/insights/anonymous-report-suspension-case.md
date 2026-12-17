@@ -7,6 +7,7 @@ description: "노무법인 남산이 회사 측을 대리해 익명 고충신고
 basis: "근로기준법 제23조 제1항"
 refs: ["LSA", "NAMSAN_CASE"]
 services: ["S03", "S04", "S10"]
+relCases: ["c145"]
 permalink: /insights/anonymous-report-suspension-case/
 ---
 

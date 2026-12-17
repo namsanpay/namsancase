@@ -20,6 +20,15 @@ layout: base.njk
   </div>
   {% endif %}
 
+  {% if relCases and relCases.length %}
+  <div class="rel-svc rel-cases">
+    <p class="refs-h">관련 수행사례</p>
+    <ul>{% for id in relCases %}{% set rc = cases | byId(id) %}{% if rc %}<li><a href="/cases/{{ rc.id }}/">{{ rc.title }}</a> <span>{{ rc.forum }}</span></li>{% endif %}{% endfor %}</ul>
+  </div>
+  {% endif %}
+
+  {% set askMap = { "노동위원회": "구제신청서를 받으셨다면 신청서와 답변서 제출 기한을 함께 알려 주십시오.", "근로자성": "구제신청서나 진정서를 받으셨다면 계약서와 답변서 제출 기한을 함께 알려 주십시오.", "직장 내 괴롭힘": "신고가 접수되었다면 접수일, 당사자 관계, 지금까지 한 조치를 알려 주십시오.", "괴롭힘": "신고가 접수되었다면 접수일, 당사자 관계, 지금까지 한 조치를 알려 주십시오.", "징계조사": "조사나 징계를 검토 중이라면 적용 규정과 지금까지 확인된 사실관계를 알려 주십시오.", "해고": "징계나 해고를 검토 중이라면 적용 규정과 지금까지 확인된 사실관계를 알려 주십시오." } %}
+  {% if askMap[category] %}<p class="note ask-note">{{ askMap[category] }}</p>{% endif %}
   {% set consultRole = "" %}{% include "consult.njk" %}
 
   {% if pn.older or pn.newer %}

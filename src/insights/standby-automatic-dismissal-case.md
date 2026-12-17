@@ -7,6 +7,7 @@ description: "노무법인 남산이 회사 측을 대리해 대기발령 후 �
 basis: "근로기준법 제23조 제1항·제27조"
 refs: ["LSA", "NAMSAN_CASE"]
 services: ["S09", "S04", "S10"]
+relCases: ["c144"]
 permalink: /insights/standby-automatic-dismissal-case/
 ---
 

@@ -7,6 +7,7 @@ description: "사업부 폐지와 근로관계 종료는 별개의 문제입니�
 basis: "근로기준법 제24조"
 refs: ["L4"]
 services: ["S08"]
+relCases: ["c106"]
 permalink: false  # 원래 주소: /insights/business-unit-closure-restructuring/
 draft: true # 2026-12-06 v2 개편: 센터 제외 업무(대표 확인 후 삭제 여부 결정)
 ---

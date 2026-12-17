@@ -7,6 +7,7 @@ description: "신고인은 노동청에 진정할 수 있고, 노동청은 회�
 basis: "근로기준법 제28조·제76조의3"
 refs: ["LSA76", "MOEL_MANUAL"]
 services: ["S01", "S10"]
+relCases: ["c130"]
 permalink: /insights/harassment-result-objection/
 ---
 

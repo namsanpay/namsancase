@@ -7,6 +7,7 @@ description: "괴롭힘을 이유로 한 징계는 노동위원회에서 괴롭�
 basis: "근로기준법 제23조·제28조·제76조의2"
 refs: ["LSA76", "LSA", "NLRC"]
 services: ["S10", "S01", "S04"]
+relCases: ["c130", "c146"]
 permalink: /insights/harassment-discipline-labor-commission/
 ---
 

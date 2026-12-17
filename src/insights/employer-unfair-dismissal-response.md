@@ -7,6 +7,7 @@ description: "구제신청 내용과 회사의 처분 경위를 확인하고, �
 basis: "근로기준법 제23조·제28조"
 refs: ["L3", "L5"]
 services: ["S10"]
+relCases: ["c131", "c117", "c114"]
 permalink: /insights/employer-unfair-dismissal-response/
 ---
 
