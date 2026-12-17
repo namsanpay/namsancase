@@ -34,6 +34,4 @@ permalink: /insights/labor-office-direct-investigation/
 - 조사 계획, 면담 기록, 증거 검토, 판단 근거를 체계적으로 남깁니다. 노동청은 조사를 했는지가 아니라 객관적이고 공정했는지를 봅니다.
 - 과거 조사 의무 위반 이력이 있는 사업장은 같은 일이 반복되면 바로 과태료 대상이 되므로, 신고 접수 즉시 조사에 착수합니다.
 
-<p class="note">처리지침 원문은 고용노동부 누리집에 공개되어 있지 않습니다. 위 내용은 고용노동부 확인을 거친 언론 보도(헤럴드경제, 2026. 5. 8.)와 법무법인 태평양·화우의 해설이 일치하는 범위에서 정리했습니다.</p>
-
 관련 업무: [직장 내 괴롭힘 외부조사](/investigation/harassment/) · 관련 해설: [대표이사가 직장 내 괴롭힘으로 신고되면 누가 조사하나요?](/insights/ceo-reported-harassment-investigation/) · [직장 내 괴롭힘 조사 결과에 불복하면 어떻게 되나요?](/insights/harassment-result-objection/)
