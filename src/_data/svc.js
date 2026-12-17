@@ -620,7 +620,6 @@ export default [
       "P_2011DA78804",
       "P_2014DU12598",
       "P_2015DU38092",
-      "P_2024DU37015",
       "BILL_PRESUME",
       "NAMSAN_RECORD"
     ],
