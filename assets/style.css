@@ -548,3 +548,7 @@ article .consult-box{margin:36px 0 32px}
 /* 담당 노무사 한 줄 */
 .lead-person{margin-top:.6em;font-weight:600}
 .lead-person a{font-weight:500;white-space:nowrap}
+
+.rel-cases ul{flex-direction:column;gap:6px}
+.rel-cases li span{color:var(--muted);font-size:14px;margin-left:6px}
+.ask-note{margin-top:24px;max-width:860px}
