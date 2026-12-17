@@ -16,7 +16,7 @@ eleventyComputed:
 <article class="article">
   <p><a class="cat" href="{{ listUrl }}{% if not isCase %}?type={{ c.type | urlencode }}{% endif %}">{{ c.type }}</a></p>
   <h1>{{ c.title }}</h1>
-  <p class="meta">{{ c.forum }} · {{ site.center }}</p>
+  <p class="meta">{{ c.forum }} · {{ site.center }}{% if c.type == "징계 Q&A" %} · 작성 {{ site.name }} · 2026. 12. 17.{% endif %}</p>
   <div class="prose">
     <h2>{{ "사건 요지와 결과" if isCase else ("핵심 답변" if c.type == "징계 Q&A" else "판단 요지") }}</h2>
     <p>{{ c.summary }}</p>
@@ -54,6 +54,19 @@ eleventyComputed:
       "@type": "FAQPage",
       "mainEntity": [{ "@type": "Question", "name": {{ c.title | dump | safe }}, "acceptedAnswer": { "@type": "Answer", "text": {{ (c.summary + " " + c.point) | dump | safe }} } }]
     },
+    {
+      "@type": "Article",
+      "headline": {{ c.title | dump | safe }},
+      "description": {{ c.summary | dump | safe }},
+      "articleSection": {{ c.type | dump | safe }},
+      "about": {{ c.forum | dump | safe }},
+      "datePublished": "2026-12-17",
+      "dateModified": "{{ site.updatedISO }}",
+      "author": { "@type": "Organization", "name": "{{ site.name }}", "@id": "{{ site.url }}/#org" },
+      "publisher": { "@id": "{{ site.url }}/#org" },
+      "mainEntityOfPage": "{{ site.url }}{{ page.url }}",
+      "inLanguage": "ko-KR"
+    },
     {% else %}
     {
       "@type": "Article",
@@ -65,7 +78,7 @@ eleventyComputed:
       "author": { "@type": "Organization", "name": "{{ site.name }}", "@id": "{{ site.url }}/#org" },
       "publisher": { "@id": "{{ site.url }}/#org" },
       "mainEntityOfPage": "{{ site.url }}{{ page.url }}",
-      {% if c.src %}"isBasedOn": "{{ c.src }}",{% endif %}
+      {% if c.src %}"isBasedOn": {{ c.src | dump | safe }},{% endif %}
       "inLanguage": "ko-KR"
     },
     {% endif %}

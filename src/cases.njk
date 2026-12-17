@@ -42,7 +42,7 @@ var q=new URLSearchParams(location.search).get('area');if(q){a=q;f();}})();
   "@type": "ItemList",
   "name": "{{ site.center }} 수행사례",
   "itemListElement": [{% set k = 0 %}{% for c in cases %}{% if c.type == "수행사례" %}{% set k = k + 1 %}{% if k > 1 %},{% endif %}
-    { "@type": "ListItem", "position": {{ k }}, "item": { "@type": "Article", "headline": {{ c.title | dump | safe }}, "description": {{ c.summary | dump | safe }}, "url": "{{ site.url }}/cases/{{ c.id }}/"{% if c.src %}, "isBasedOn": "{{ c.src }}"{% endif %}, "publisher": { "@id": "{{ site.url }}/#org" } } }{% endif %}{% endfor %}
+    { "@type": "ListItem", "position": {{ k }}, "item": { "@type": "Article", "headline": {{ c.title | dump | safe }}, "description": {{ c.summary | dump | safe }}, "url": "{{ site.url }}/cases/{{ c.id }}/"{% if c.src %}, "isBasedOn": {{ c.src | dump | safe }}{% endif %}, "publisher": { "@id": "{{ site.url }}/#org" } } }{% endif %}{% endfor %}
   ]
 }
 </script>

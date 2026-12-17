@@ -6,7 +6,7 @@ export default {
   centerSub: "징계·괴롭힘·노동위원회 대응",
   centerEn: "NAMSAN DISPUTE RESOLUTION CENTER",
   url: "https://namsancase.com",
-  updated: "2026. 12. 17.",
+  updated: "2026. 12. 18.",
   hotline: "010-7561-3800", // 법인 상담 휴대폰(듀얼번호)
   kakao: "https://pf.kakao.com/_jYxhxmX", // 카카오톡 채널 (비즈니스 심사 중, 2026.12.6)
   // 본사 구성원 프로필(namsanhr.com 구성원 페이지 기준, 2026-12-17 확인)
@@ -29,7 +29,7 @@ export default {
     { name: "조현주", title: "공인노무사", area: "인력관리 및 조직 내 갈등 대응", url: "/personnel/" },
   ],
 
-  updatedISO: "2026-12-17",
+  updatedISO: "2026-12-18",
   title: "남산 개별분쟁 지원센터 | 노동위원회·부당해고·부당징계·직장 내 괴롭힘 조사 전문 노무법인 – 노무법인 남산",
   tagline: "노동위원회·부당해고·부당징계·직장 내 괴롭힘 조사 전문 노무법인.",
   description: "노무법인 남산은 노동위원회 부당해고·부당징계 구제신청, 직장 내 괴롭힘 외부조사, 징계위원회 운영 및 노동청 진정 사건을 수행하는 인사노무 분쟁 전문 노무법인입니다. 초기 대응부터 지방·중앙노동위원회 사건 대리까지 체계적으로 수행합니다.",

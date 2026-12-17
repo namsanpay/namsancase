@@ -3,4 +3,5 @@
 export default [
   { from: "/dismissal/termination/", to: "/dismissal/disciplinary/", label: "임원 해임·권고사직·계약 종료", toLabel: "징계·해고 및 인사위원회 자문" },
   { from: "/prevention/", to: "/personnel/", label: "인사규정 및 분쟁 예방 컨설팅", toLabel: "인력관리 및 조직 내 갈등 대응" },
+  { from: "/investigation/", to: "/investigation/harassment/", label: "외부조사", toLabel: "직장 내 괴롭힘 외부조사" },
 ];
