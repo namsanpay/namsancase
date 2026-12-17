@@ -544,3 +544,7 @@ article .consult-box{margin:36px 0 32px}
 .svc-cases .more-l{margin-top:10px}
 @media (max-width:720px){.area-sel{margin-left:0;width:100%}.board .links .src{margin-left:0}}
 .svc-cases{margin-top:40px}
+
+/* 담당 노무사 한 줄 */
+.lead-person{margin-top:.6em;font-weight:600}
+.lead-person a{font-weight:500;white-space:nowrap}
