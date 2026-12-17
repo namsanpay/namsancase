@@ -9,6 +9,16 @@ export default {
   updated: "2026. 12. 17.",
   hotline: "010-7561-3800", // 법인 상담 휴대폰(듀얼번호)
   kakao: "https://pf.kakao.com/_jYxhxmX", // 카카오톡 채널 (비즈니스 심사 중, 2026.12.6)
+  // 본사 구성원 프로필(namsanhr.com 구성원 페이지 기준, 2026-12-17 확인)
+  profiles: {
+    "정규형": { title: "대표노무사", url: "https://www.namsanhr.com/page/member_view.php?wr_id=1" },
+    "임동환": { title: "부대표", url: "https://www.namsanhr.com/page/member_view.php?wr_id=2" },
+    "서동운": { title: "부대표", url: "https://www.namsanhr.com/page/member_view.php?wr_id=3" },
+    "김민주": { title: "공인노무사", url: "https://www.namsanhr.com/page/member_view.php?wr_id=4" },
+    "배민지": { title: "공인노무사", url: "https://www.namsanhr.com/page/member_view.php?wr_id=5" },
+    "박주희": { title: "공인노무사", url: "https://www.namsanhr.com/page/member_view.php?wr_id=7" },
+    "조현주": { title: "공인노무사", url: "https://www.namsanhr.com/page/member_view.php?wr_id=9" },
+  },
   team: [
     { name: "정규형", title: "대표노무사", area: "노동위원회 사건, 집단적 노사관계", url: "/labor-commission/" },
     { name: "임동환", title: "부대표 · 공인노무사", area: "직장 내 괴롭힘 외부조사", url: "/investigation/harassment/" },

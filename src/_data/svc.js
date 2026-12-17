@@ -2,6 +2,7 @@
 export default [
   {
     "id": "S01",
+    "leadText": "이 조사는 노무법인 남산 임동환 부대표 등 전담 노무사 2인이 맡습니다.",
     "author": "임동환",
     "url": "/investigation/harassment/",
     "icon": "people",
