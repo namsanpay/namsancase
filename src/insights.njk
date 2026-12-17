@@ -1,7 +1,7 @@
 ---
 layout: base.njk
 title: 해설
-description: 직장 내 괴롭힘, 징계·해고, 노동위원회 사건에 관한 판례 해설과 실무 해설, 징계·해고·휴직 인사노무 Q&A.
+description: 직장 내 괴롭힘, 징계·해고, 노동위원회 사건에 관한 판례 해설과 실무 해설, 징계·해고·휴직 Q&A.
 permalink: /insights/
 ---
 <div class="sub-hero"><nav class="crumbs wrap" aria-label="위치"><a href="/">홈</a> › <span>해설</span></nav>
@@ -16,11 +16,7 @@ permalink: /insights/
     <button type="button" class="chip on" data-f="all">전체</button>
     <button type="button" class="chip" data-f="판례 해설">판례 해설</button>
     <button type="button" class="chip" data-f="실무 해설">실무 해설</button>
-    <button type="button" class="chip" data-f="인사노무 Q&A">인사노무 Q&A</button>
-    <select class="area-sel" aria-label="업무 분야">
-      <option value="all">업무 분야 전체</option>
-      {% for sv in svc %}<option value="{{ sv.id }}">{{ sv.title }}</option>{% endfor %}
-    </select>
+    <button type="button" class="chip" data-f="징계 Q&A">징계 Q&A</button>
   </div>
   <ul class="board">
     {% for p in collections.posts %}
@@ -48,8 +44,7 @@ permalink: /insights/
 (function(){var t='all',a='all',cards=[].slice.call(document.querySelectorAll('.board .card')),empty=document.querySelector('.empty');
 function f(){var n=0;cards.forEach(function(c){var ok=(t==='all'||c.dataset.type===t)&&(a==='all'||(' '+c.dataset.area+' ').indexOf(' '+a+' ')>-1);c.hidden=!ok;if(ok)n++;});empty.hidden=n>0;}
 [].forEach.call(document.querySelectorAll('.board-filter .chip'),function(b){b.addEventListener('click',function(){t=b.dataset.f;[].forEach.call(document.querySelectorAll('.board-filter .chip'),function(x){x.classList.toggle('on',x===b)});f();});});
-var sel=document.querySelector('.area-sel');sel.addEventListener('change',function(e){a=e.target.value;f();});
-var p=new URLSearchParams(location.search),q=p.get('area'),ty=p.get('type');if(q){a=q;sel.value=q;}if(ty){t=ty;[].forEach.call(document.querySelectorAll('.board-filter .chip'),function(x){x.classList.toggle('on',x.dataset.f===ty)});}if(q||ty)f();})();
+var p=new URLSearchParams(location.search),q=p.get('area'),ty=p.get('type');if(q){a=q;}if(ty){t=ty;[].forEach.call(document.querySelectorAll('.board-filter .chip'),function(x){x.classList.toggle('on',x.dataset.f===ty)});}if(q||ty)f();})();
 </script>
 
 <section class="wrap section section-last">

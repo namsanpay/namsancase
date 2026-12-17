@@ -12,12 +12,6 @@ permalink: /cases/
 </section></div>
 
 <section class="wrap section" id="board">
-  <div class="board-filter" role="group" aria-label="업무 분야">
-    <select class="area-sel" aria-label="업무 분야">
-      <option value="all">업무 분야 전체</option>
-      {% for sv in svc %}<option value="{{ sv.id }}">{{ sv.title }}</option>{% endfor %}
-    </select>
-  </div>
   <ul class="board">
     {% for c in cases %}{% if c.type == "수행사례" %}
     <li class="card" id="{{ c.id }}" data-area="{{ c.area | join(' ') }}">
@@ -35,8 +29,7 @@ permalink: /cases/
 <script>
 (function(){var a='all',cards=[].slice.call(document.querySelectorAll('.board .card')),empty=document.querySelector('.empty');
 function f(){var n=0;cards.forEach(function(c){var ok=(a==='all'||(' '+c.dataset.area+' ').indexOf(' '+a+' ')>-1);c.hidden=!ok;if(ok)n++;});empty.hidden=n>0;}
-var sel=document.querySelector('.area-sel');sel.addEventListener('change',function(e){a=e.target.value;f();});
-var q=new URLSearchParams(location.search).get('area');if(q){a=q;sel.value=q;f();}})();
+var q=new URLSearchParams(location.search).get('area');if(q){a=q;f();}})();
 </script>
 
 <section class="wrap section section-last">

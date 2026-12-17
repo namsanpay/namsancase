@@ -80,7 +80,7 @@ eleventyComputed:
   </div>
   {% endif %}
 
-{% set rc = [] %}{% for c in cases %}{% if s.id in c.area and c.type != '인사노무 Q&A' %}{% set rc = (rc.push(c), rc) %}{% endif %}{% endfor %}
+{% set rc = [] %}{% for c in cases %}{% if s.id in c.area and c.type != '징계 Q&A' %}{% set rc = (rc.push(c), rc) %}{% endif %}{% endfor %}
   {% if rc.length %}
   <div class="svc-sec svc-cases">
     <h2>관련 수행사례·판례</h2>

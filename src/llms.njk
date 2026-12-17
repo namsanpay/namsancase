@@ -17,7 +17,7 @@ eleventyExcludeFromCollections: true
 ## 수행사례
 {% for c in cases %}{% if c.type == "수행사례" %}- [{{ c.title }}]({{ site.url }}/cases/{{ c.id }}/): {{ c.forum }}
 {% endif %}{% endfor %}
-## 판례 해설·인사노무 Q&A
+## 판례 해설·징계 Q&A
 {% for c in cases %}{% if c.type != "수행사례" %}- [{{ c.title }}]({{ site.url }}/insights/{{ c.id }}/): {{ c.type }} · {{ c.forum }}
 {% endif %}{% endfor %}
 ## 안내 페이지

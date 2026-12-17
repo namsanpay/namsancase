@@ -18,7 +18,7 @@ eleventyComputed:
   <h1>{{ c.title }}</h1>
   <p class="meta">{{ c.forum }} · {{ site.center }}</p>
   <div class="prose">
-    <h2>{{ "사건 요지와 결과" if isCase else ("핵심 답변" if c.type == "인사노무 Q&A" else "판단 요지") }}</h2>
+    <h2>{{ "사건 요지와 결과" if isCase else ("핵심 답변" if c.type == "징계 Q&A" else "판단 요지") }}</h2>
     <p>{{ c.summary }}</p>
     <h2>실무 포인트</h2>
     <p>{{ c.point }}</p>
@@ -49,7 +49,7 @@ eleventyComputed:
 {
   "@context": "https://schema.org",
   "@graph": [
-    {% if c.type == "인사노무 Q&A" %}
+    {% if c.type == "징계 Q&A" %}
     {
       "@type": "FAQPage",
       "mainEntity": [{ "@type": "Question", "name": {{ c.title | dump | safe }}, "acceptedAnswer": { "@type": "Answer", "text": {{ (c.summary + " " + c.point) | dump | safe }} } }]
