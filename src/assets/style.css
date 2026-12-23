@@ -552,3 +552,12 @@ article .consult-box{margin:36px 0 32px}
 .rel-cases ul{flex-direction:column;gap:6px}
 .rel-cases li span{color:var(--muted);font-size:14px;margin-left:6px}
 .ask-note{margin-top:24px;max-width:860px}
+
+/* 2026-12-24 수행사례 목록 실적 요약·상담 버튼, 해설 본문 상담 상자·FAQ */
+.board-sum{max-width:960px;margin:0 0 20px;font-weight:700}
+.board-cta{max-width:960px;margin:28px 0 0;text-align:center}
+.board-cta .btn{white-space:normal;text-align:center;padding-top:14px;padding-bottom:14px}
+.prose .cta{margin-top:36px}
+.prose .cta strong{color:#fff}
+.prose .cta .consult-btns{margin:0}
+.article .faq{margin-top:40px}

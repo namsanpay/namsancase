@@ -11,7 +11,15 @@ permalink: /cases/
   <p>노무법인 남산이 회사 측에서 수행한 외부조사와 노동위원회 사건을 업무 분야별로 모았습니다.</p>
 </section></div>
 
+{% set nAll = 0 %}{% set nWin = 0 %}{% set nSettle = 0 %}{% set nInv = 0 %}
+{% for c in cases %}{% if c.type == "수행사례" %}{% set nAll = nAll + 1 %}{% if "외부조사" in c.forum %}{% set nInv = nInv + 1 %}{% elif "취하" in c.forum or "화해" in c.forum %}{% set nSettle = nSettle + 1 %}{% elif "기각" in c.forum or "초심 취소" in c.forum %}{% set nWin = nWin + 1 %}{% endif %}{% endif %}{% endfor %}
 <section class="wrap section" id="board">
+  <p class="cases-note board-sum">공개 사측 수행사례 {{ nAll }}건 · 노동위원회 기각·초심 취소 {{ nWin }}건 / 취하·화해 {{ nSettle }}건 / 괴롭힘 외부조사 {{ nInv }}건</p>
+  <div class="board-filter" role="group" aria-label="업무 분야">
+    <button type="button" class="chip on" data-f="all">전체</button>
+    {% for b in [["S01", "괴롭힘 외부조사"], ["S03", "비위·징계조사"], ["S04", "징계·해고"], ["S07", "근로자성"], ["S09", "인력관리·전보"], ["S10", "노동위원회 대리"]] %}<button type="button" class="chip" data-f="{{ b[0] }}">{{ b[1] }}({{ cases | areaCount(b[0]) }})</button>
+    {% endfor %}
+  </div>
   <ul class="board">
     {% for c in cases %}{% if c.type == "수행사례" %}
     <li class="card" id="{{ c.id }}" data-area="{{ c.area | join(' ') }}">
@@ -25,11 +33,14 @@ permalink: /cases/
   </ul>
   <p class="empty" hidden>이 분야에 게시된 수행사례가 없습니다.</p>
   <p class="note">수행사례는 고객사가 특정되지 않도록 익명 처리한 노무법인 남산의 실제 사건입니다. 결과는 개별 사건의 사실관계에 따른 것으로, 같은 결론을 보장하지 않습니다.</p>
+  <p class="board-cta"><a class="btn btn-primary btn-lg" href="/contact/">우리 회사와 유사한 사건의 사측 방어 가능성 검토하기</a></p>
 </section>
 <script>
 (function(){var a='all',cards=[].slice.call(document.querySelectorAll('.board .card')),empty=document.querySelector('.empty');
 function f(){var n=0;cards.forEach(function(c){var ok=(a==='all'||(' '+c.dataset.area+' ').indexOf(' '+a+' ')>-1);c.hidden=!ok;if(ok)n++;});empty.hidden=n>0;}
-var q=new URLSearchParams(location.search).get('area');if(q){a=q;f();}})();
+var chips=[].slice.call(document.querySelectorAll('.board-filter .chip'));function s(v){a=v;chips.forEach(function(x){x.classList.toggle('on',x.dataset.f===v)});f();}
+chips.forEach(function(b){b.addEventListener('click',function(){s(b.dataset.f);});});
+var q=new URLSearchParams(location.search).get('area');if(q)s(q);})();
 </script>
 
 <section class="wrap section section-last">

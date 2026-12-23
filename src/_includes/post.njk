@@ -10,6 +10,12 @@ layout: base.njk
   <div class="prose">
     {{ content | safe }}
   </div>
+  {% if faq and faq.length %}
+  <div class="svc-sec faq">
+    <h2>자주 묻는 질문</h2>
+    {% for f in faq %}<details{% if loop.first %} open{% endif %}><summary>{{ f.q }}</summary><p>{{ f.a }}</p></details>{% endfor %}
+  </div>
+  {% endif %}
   {% set basis = basis %}{% set refs = refs %}
   {% include "refs.njk" %}
 
@@ -53,6 +59,9 @@ layout: base.njk
       "mainEntityOfPage": "{{ site.url }}{{ page.url }}",
       "inLanguage": "ko-KR"
     },
+    {% if faq and faq.length %}{ "@type": "FAQPage", "mainEntity": [{% for f in faq %}
+      { "@type": "Question", "name": {{ f.q | dump | safe }}, "acceptedAnswer": { "@type": "Answer", "text": {{ f.a | dump | safe }} } }{% if not loop.last %},{% endif %}{% endfor %}
+    ] },{% endif %}
     {
       "@type": "BreadcrumbList",
       "itemListElement": [

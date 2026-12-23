@@ -8,9 +8,9 @@ eleventyExcludeFromCollections: true
   {%- for s in svc %}
   <url><loc>{{ site.url }}{{ s.url }}</loc><lastmod>{{ site.updatedISO }}</lastmod></url>
   {%- endfor %}
-  <url><loc>{{ site.url }}/cases/</loc><lastmod>{{ site.updatedISO }}</lastmod></url>
+  <url><loc>{{ site.url }}/cases/</loc><lastmod>{{ site.boardUpdatedISO }}</lastmod></url>
   <url><loc>{{ site.url }}/expertise/</loc><lastmod>{{ site.updatedISO }}</lastmod></url>
-  <url><loc>{{ site.url }}/insights/</loc><lastmod>{{ site.updatedISO }}</lastmod></url>
+  <url><loc>{{ site.url }}/insights/</loc><lastmod>{{ site.boardUpdatedISO }}</lastmod></url>
   <url><loc>{{ site.url }}/contact/</loc><lastmod>{{ site.updatedISO }}</lastmod></url>
   {%- for c in cases %}
   <url><loc>{{ site.url }}{{ '/cases/' if c.type == '수행사례' else '/insights/' }}{{ c.id }}/</loc><lastmod>{{ site.updatedISO }}</lastmod></url>

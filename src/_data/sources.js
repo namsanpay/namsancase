@@ -28,6 +28,7 @@ export default {
   P_2014DU12598: { label: "대법원 2018. 6. 15. 선고 2014두12598, 2014두12604 판결", pub: "대법원", url: "https://www.scourt.go.kr/sjudge/1529395804591_171004.pdf" },
   P_2015DU38092: { label: "대법원 2018. 10. 12. 선고 2015두38092 판결", pub: "대법원", url: "https://www.scourt.go.kr/sjudge/1539666906320_141506.pdf" },
   P_2024DU32973: { label: "대법원 2024. 7. 25. 선고 2024두32973 판결", pub: "국가법령정보센터", url: "https://www.law.go.kr/LSW//precInfoP.do?precSeq=241221" },
+  P_2020DA253744: { label: "대법원 2023. 7. 13. 선고 2020다253744 판결", pub: "국가법령정보센터", url: "https://www.law.go.kr/LSW/precInfoP.do?precSeq=238987" },
   P_2024DA250873: { label: "대법원 2024. 9. 12. 선고 2024다250873 판결", pub: "대법원", url: "https://scourt.go.kr/supreme/news/NewsViewAction2.work?gubun=4&seqnum=10049" },
   P_2024DU40493: { label: "대법원 2024. 9. 13. 선고 2024두40493 판결", pub: "대법원", url: "https://scourt.go.kr/sjudge/1727095596283_214636.pdf" },
   SCOURT_EN_BANC_2026: { label: "대법원 보도자료 — 부당해고구제재심판정취소 사건(2024두64888·2025두34603) 전원합의체 공개변론 진행 (2026. 11. 3.)", pub: "대법원", url: "https://www.scourt.go.kr/portal/news/NewsViewAction.work?gubun=6&seqnum=3071" },

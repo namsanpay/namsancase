@@ -33,6 +33,7 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("iso", (d) => new Date(d).toISOString());
   eleventyConfig.addFilter("head", (arr, n) => (arr || []).slice(0, n));
   eleventyConfig.addFilter("byId", (arr, id) => (arr || []).find((x) => x.id === id));
+  eleventyConfig.addFilter("areaCount", (arr, id) => (arr || []).filter((x) => x.type === "수행사례" && x.area.includes(id)).length);
   eleventyConfig.addFilter("postByNo", (posts, no) => (posts || []).find((p) => p.data.no === no));
   eleventyConfig.addFilter("prevNext", (posts, url) => {
     const i = posts.findIndex((p) => p.url === url);
