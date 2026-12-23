@@ -17,7 +17,7 @@ permalink: /cases/
   <p class="cases-note board-sum">공개 사측 수행사례 {{ nAll }}건 · 노동위원회 기각·초심 취소 {{ nWin }}건 / 취하·화해 {{ nSettle }}건 / 괴롭힘 외부조사 {{ nInv }}건</p>
   <div class="board-filter" role="group" aria-label="업무 분야">
     <button type="button" class="chip on" data-f="all">전체</button>
-    {% for b in [["S01", "괴롭힘 외부조사"], ["S03", "비위·징계조사"], ["S04", "징계·해고"], ["S07", "근로자성"], ["S09", "인력관리·전보"], ["S10", "노동위원회 대리"]] %}<button type="button" class="chip" data-f="{{ b[0] }}">{{ b[1] }}({{ cases | areaCount(b[0]) }})</button>
+    {% for b in [["S01", "괴롭힘"], ["S03", "비위·징계조사"], ["S04", "징계·해고"], ["S07", "근로자성"], ["S09", "인력관리·전보"], ["S10", "노동위원회 대리"]] %}<button type="button" class="chip" data-f="{{ b[0] }}">{{ b[1] }}({{ cases | areaCount(b[0]) }})</button>
     {% endfor %}
   </div>
   <ul class="board">
