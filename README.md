@@ -1,4 +1,7 @@
-# 남산 개별분쟁 지원센터 (namsancase.com)
+# 남산 인사분쟁 지원센터 (namsancase.com)
+
+## 2026-12-26 명칭 변경 (대표 지시)
+- 남산 개별분쟁 지원센터 → **남산 인사분쟁 지원센터**(부제 유지). 옛 명칭 두 개는 구조화 데이터 alternateName과 llms.txt에만 유지
 
 ## 2026-12-17 명칭·대상 변경 (대표 지시)
 - 명칭: 남산 인사분쟁 해결센터 → **남산 개별분쟁 지원센터**(부제: 징계·괴롭힘·노동위원회 대응). site.js의 center·centerSub로 관리
@@ -6,7 +9,7 @@
 - 구조화 데이터 alternateName에 옛 명칭 유지
 
 
-노무법인 남산의 기업 측 개별분쟁 홈페이지. 남산PAY(namsanpay.com)와 같은 11ty 구조.
+노무법인 남산의 기업 측 인사분쟁 홈페이지. 남산PAY(namsanpay.com)와 같은 11ty 구조.
 
 - 원고: 공용드라이브 '남산AI공용자료실 > 컨텐츠원고'의 ChatGPT 제작지시서·1차 콘텐츠원고(2026-12-06)를 문구 그대로 반영
 - 서비스 11개: `src/_data/svc.js` / 실무 Q&A: `src/insights/*.md` (draft: true면 비공개) / 근거 링크: `src/_data/sources.js`
